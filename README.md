@@ -4,7 +4,7 @@ Material complementario del artículo. El estudio compara la generación directa
 
 | Material | Contenido |
 | --- | --- |
-| Artículo | [Fuente LaTeX](version2.tex) con la clase [IEEEtran](IEEEtran.cls) y [documento editable de Word](version2.docx). |
+| Artículo | [Fuente LaTeX](articulo.tex) con la clase [IEEEtran](IEEEtran.cls) y [documento editable de Word](articulo.docx). |
 | [Manual de despliegue y reproducción](MANUAL_DESPLIEGUE.md) | Instalación, validación de referencias, ensayo corto con 7B, análisis y PIT. |
 | [Banco completo](corridas/banco-historico) | 20 tareas Java y 132 pruebas JUnit. |
 | [Banco de evaluación](corridas/banco-evaluacion) | 12 tareas y 78 pruebas, usadas en los ensayos comparativos. |
