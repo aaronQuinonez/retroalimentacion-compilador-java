@@ -1,0 +1,24 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 5,
+          "mensaje": "'(' expected",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 5,
+          "mensaje": "',', ')', or '[' expected",
+          "detalles": []
+        }
+      ]
+    }
+  ]
+}

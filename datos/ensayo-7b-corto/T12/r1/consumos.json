@@ -1,0 +1,79 @@
+{
+  "generacion_compartida": {
+    "llamadas_modelo": 1,
+    "llamadas_con_tokens": 1,
+    "segundos_api": 27.420138599991333,
+    "input_tokens": 486,
+    "output_tokens": 663,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  },
+  "ramas": {
+    "C0": {
+      "incremental": {
+        "llamadas_modelo": 0,
+        "llamadas_con_tokens": 0,
+        "segundos_api": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "con_generacion_compartida": {
+        "llamadas_modelo": 1,
+        "llamadas_con_tokens": 1,
+        "segundos_api": 27.420138599991333,
+        "input_tokens": 486,
+        "output_tokens": 663,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "llamadas_compilador": 0,
+      "segundos_compilador": 0
+    },
+    "C1": {
+      "incremental": {
+        "llamadas_modelo": 1,
+        "llamadas_con_tokens": 1,
+        "segundos_api": 18.516952499980107,
+        "input_tokens": 770,
+        "output_tokens": 443,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "con_generacion_compartida": {
+        "llamadas_modelo": 2,
+        "llamadas_con_tokens": 2,
+        "segundos_api": 45.93709109997144,
+        "input_tokens": 1256,
+        "output_tokens": 1106,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "llamadas_compilador": 0,
+      "segundos_compilador": 0
+    },
+    "C2": {
+      "incremental": {
+        "llamadas_modelo": 2,
+        "llamadas_con_tokens": 2,
+        "segundos_api": 39.722956899990095,
+        "input_tokens": 1852,
+        "output_tokens": 938,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "con_generacion_compartida": {
+        "llamadas_modelo": 3,
+        "llamadas_con_tokens": 3,
+        "segundos_api": 67.14309549998143,
+        "input_tokens": 2338,
+        "output_tokens": 1601,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "llamadas_compilador": 3,
+      "segundos_compilador": 5.323754700017162
+    }
+  }
+}

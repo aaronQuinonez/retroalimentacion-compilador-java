@@ -1,0 +1,64 @@
+{
+  "C0": [
+    {
+      "compila": true,
+      "superadas": 4,
+      "total": 7,
+      "estado": "FALLOS",
+      "errores": []
+    }
+  ],
+  "C1": [
+    {
+      "compila": true,
+      "superadas": 4,
+      "total": 7,
+      "estado": "FALLOS",
+      "errores": []
+    },
+    {
+      "compila": true,
+      "superadas": 7,
+      "total": 7,
+      "estado": "OK",
+      "errores": []
+    },
+    {
+      "compila": true,
+      "superadas": 7,
+      "total": 7,
+      "estado": "OK",
+      "errores": []
+    },
+    {
+      "compila": true,
+      "superadas": 7,
+      "total": 7,
+      "estado": "OK",
+      "errores": []
+    },
+    {
+      "compila": true,
+      "superadas": 7,
+      "total": 7,
+      "estado": "OK",
+      "errores": []
+    },
+    {
+      "compila": true,
+      "superadas": 7,
+      "total": 7,
+      "estado": "OK",
+      "errores": []
+    }
+  ],
+  "C2": [
+    {
+      "compila": true,
+      "superadas": 4,
+      "total": 7,
+      "estado": "FALLOS",
+      "errores": []
+    }
+  ]
+}

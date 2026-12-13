@@ -1,0 +1,26 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 49,
+          "mensaje": "incompatible types: cannot infer type arguments for LinkedList<>",
+          "detalles": [
+            "reason: inference variable E has incompatible bounds"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 50,
+          "mensaje": "incompatible types: Comparator<Tarea> cannot be converted to Comparator<? super String>",
+          "detalles": []
+        }
+      ]
+    }
+  ]
+}

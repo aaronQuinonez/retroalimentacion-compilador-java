@@ -1,0 +1,36 @@
+{
+  "C0": [
+    {
+      "compila": true,
+      "superadas": 6,
+      "total": 6,
+      "estado": "OK",
+      "errores": []
+    }
+  ],
+  "C1": [
+    {
+      "compila": true,
+      "superadas": 6,
+      "total": 6,
+      "estado": "OK",
+      "errores": []
+    },
+    {
+      "compila": true,
+      "superadas": 5,
+      "total": 6,
+      "estado": "FALLOS",
+      "errores": []
+    }
+  ],
+  "C2": [
+    {
+      "compila": true,
+      "superadas": 6,
+      "total": 6,
+      "estado": "OK",
+      "errores": []
+    }
+  ]
+}

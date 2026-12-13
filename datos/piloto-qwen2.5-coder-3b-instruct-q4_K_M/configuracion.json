@@ -1,0 +1,38 @@
+{
+  "banco": "revision_experimental/banco_piloto",
+  "junit": "dependencias/org.junit_4.13.2.v20240929-1000.jar",
+  "hamcrest": "dependencias/org.hamcrest_3.0.0.jar",
+  "imagen_java": "eclipse-temurin:21-jdk",
+  "modo": "piloto",
+  "proveedor": "ollama",
+  "modelo": "qwen2.5-coder:3b-instruct-q4_K_M",
+  "salida": "datos/piloto-qwen2.5-coder-3b-instruct-q4_K_M",
+  "repeticiones": 3,
+  "tareas": null,
+  "max_tokens": 4096,
+  "temperatura": null,
+  "imagen_id": "sha256:c861c938f5ca89b5f2c22ac53d1dc270a1b029bace4fbccb6aa7966d569656d0",
+  "K": 5,
+  "huella_banco": {
+    "base/src/piloto/base/Almacen.java": "66a0035c5c2e059800eaded99e2712e67a388b7a25a5cd0edf86871c718e5cbe",
+    "base/src/piloto/base/Evento.java": "01e11b175d1eed41f3e482b6ecc132e9c25e085dfa6dc835b0af2e7b7010e543",
+    "base/src/piloto/base/Oferta.java": "8f861b72cf62e52905751a2d38bda238787b627f34538586cb996237acc64cad",
+    "base/src/piloto/base/Resultado.java": "530279207400e8108f9cbd956b1e8fac758fc7c04a8823aec44199eec2e91101",
+    "oculto/P01/BalanceKardexTest.java": "9468bea1fb0d0807bb24f185178c1c47d61c020b6945af48761de3fd9d83e584",
+    "oculto/P02/ConsultaCatalogoTest.java": "5e91d77d121346ba56b47be36472b5da1023174476a30b8abbf1580b47a9dd84",
+    "oculto/P03/SeleccionOfertasTest.java": "21f7fa59db32a6fc61518feec4b74a0245eaeaeddba97d50637193b8d3a73667",
+    "oculto/P04/ResolucionEnLoteTest.java": "b8db76106eb2c6cd268d7f86a2f80b818c672a127b34cd027ebada7a630b0bf4",
+    "referencia/P01/BalanceKardex.java": "4484b84cc8d1e54f7fd73f28769cbe48828810461998569da2112f022b73c427",
+    "referencia/P02/ConsultaCatalogo.java": "4f3478027dfc19827a667134a052d5522e56b3f7ff3521202cdbba71ceea0294",
+    "referencia/P03/SeleccionOfertas.java": "3beb80831b251253198262027328d441991d9a09e41f60cf45309c7fd6959f57",
+    "referencia/P04/ResolucionEnLote.java": "eb084912de603949bf8336938b688c969df12df16c4c0dcf8565a7351efd139b",
+    "tareas/P01/especificacion.md": "f3af6dd62ed06b34e6db9598ac8c418fba641e71f2087db54cbc01858dd058ed",
+    "tareas/P02/especificacion.md": "ef0026c35fd7502f0e751e45c51a0e6176ccfc49630d3d5a9cdd3d26b8efd0b6",
+    "tareas/P03/especificacion.md": "0304f7d6c80f175bf93151451e1bfa5d97b90dfce7233224e0d01403c3c38e98",
+    "tareas/P04/especificacion.md": "13b708627e3c28325c1be666834ada93215c550a4f7d8881da459cf7355d2a82"
+  },
+  "sha256_dependencias": {
+    "org.junit_4.13.2.v20240929-1000.jar": "3efac657139b0b8024748e937e3e1dba71fbdf69fb526c60f504a3fb5490381b",
+    "org.hamcrest_3.0.0.jar": "5d66b6a4a680755cb6ed7cb104fa7835ef644667586ff0737adeb977c39ecdbc"
+  }
+}

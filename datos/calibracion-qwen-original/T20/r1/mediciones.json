@@ -1,0 +1,183 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "GestorPedidos.java",
+          "linea": 6,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Pedido",
+            "location: class GestorPedidos"
+          ]
+        },
+        {
+          "archivo": "GestorPedidos.java",
+          "linea": 7,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Notificador",
+            "location: class GestorPedidos"
+          ]
+        },
+        {
+          "archivo": "GestorPedidos.java",
+          "linea": 9,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Notificador",
+            "location: class GestorPedidos"
+          ]
+        },
+        {
+          "archivo": "GestorPedidos.java",
+          "linea": 17,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Cliente",
+            "location: class GestorPedidos"
+          ]
+        },
+        {
+          "archivo": "GestorPedidos.java",
+          "linea": 17,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Pedido",
+            "location: class GestorPedidos"
+          ]
+        },
+        {
+          "archivo": "GestorPedidos.java",
+          "linea": 29,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class EstadoPedido",
+            "location: class GestorPedidos"
+          ]
+        },
+        {
+          "archivo": "GestorPedidos.java",
+          "linea": 45,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class EstadoPedido",
+            "location: class GestorPedidos"
+          ]
+        },
+        {
+          "archivo": "GestorPedidos.java",
+          "linea": 45,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Pedido",
+            "location: class GestorPedidos"
+          ]
+        },
+        {
+          "archivo": "GestorPedidos.java",
+          "linea": 24,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Pedido",
+            "location: class GestorPedidos"
+          ]
+        },
+        {
+          "archivo": "GestorPedidos.java",
+          "linea": 24,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Pedido",
+            "location: class GestorPedidos"
+          ]
+        },
+        {
+          "archivo": "GestorPedidos.java",
+          "linea": 30,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Pedido",
+            "location: class GestorPedidos"
+          ]
+        },
+        {
+          "archivo": "GestorPedidos.java",
+          "linea": 34,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class EstadoPedido",
+            "location: class GestorPedidos"
+          ]
+        },
+        {
+          "archivo": "GestorPedidos.java",
+          "linea": 35,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable EstadoPedido",
+            "location: class GestorPedidos"
+          ]
+        },
+        {
+          "archivo": "GestorPedidos.java",
+          "linea": 35,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable EstadoPedido",
+            "location: class GestorPedidos"
+          ]
+        },
+        {
+          "archivo": "GestorPedidos.java",
+          "linea": 35,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable EstadoPedido",
+            "location: class GestorPedidos"
+          ]
+        },
+        {
+          "archivo": "GestorPedidos.java",
+          "linea": 42,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable cliente",
+            "location: class GestorPedidos"
+          ]
+        },
+        {
+          "archivo": "GestorPedidos.java",
+          "linea": 46,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Pedido",
+            "location: class GestorPedidos"
+          ]
+        },
+        {
+          "archivo": "GestorPedidos.java",
+          "linea": 47,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Pedido",
+            "location: class GestorPedidos"
+          ]
+        },
+        {
+          "archivo": "GestorPedidos.java",
+          "linea": 52,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable Pedido",
+            "location: class GestorPedidos"
+          ]
+        }
+      ]
+    }
+  ]
+}

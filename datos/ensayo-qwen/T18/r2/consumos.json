@@ -1,0 +1,72 @@
+{
+  "generacion_compartida": {
+    "llamadas_modelo": 1,
+    "segundos_api": 61.26665557600063,
+    "input_tokens": 426,
+    "output_tokens": 929,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  },
+  "ramas": {
+    "C0": {
+      "incremental": {
+        "llamadas_modelo": 0,
+        "segundos_api": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "con_generacion_compartida": {
+        "llamadas_modelo": 1,
+        "segundos_api": 61.26665557600063,
+        "input_tokens": 426,
+        "output_tokens": 929,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "llamadas_compilador": 0,
+      "segundos_compilador": 0
+    },
+    "C1": {
+      "incremental": {
+        "llamadas_modelo": 10,
+        "segundos_api": 284.29975895900134,
+        "input_tokens": 10063,
+        "output_tokens": 3671,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "con_generacion_compartida": {
+        "llamadas_modelo": 11,
+        "segundos_api": 345.56641453500197,
+        "input_tokens": 10489,
+        "output_tokens": 4600,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "llamadas_compilador": 0,
+      "segundos_compilador": 0
+    },
+    "C2": {
+      "incremental": {
+        "llamadas_modelo": 2,
+        "segundos_api": 84.87990811199961,
+        "input_tokens": 2060,
+        "output_tokens": 1220,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "con_generacion_compartida": {
+        "llamadas_modelo": 3,
+        "segundos_api": 146.14656368800024,
+        "input_tokens": 2486,
+        "output_tokens": 2149,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "llamadas_compilador": 3,
+      "segundos_compilador": 5.71159865700065
+    }
+  }
+}

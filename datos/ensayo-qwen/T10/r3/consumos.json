@@ -1,0 +1,72 @@
+{
+  "generacion_compartida": {
+    "llamadas_modelo": 1,
+    "segundos_api": 51.838430230000085,
+    "input_tokens": 311,
+    "output_tokens": 743,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  },
+  "ramas": {
+    "C0": {
+      "incremental": {
+        "llamadas_modelo": 0,
+        "segundos_api": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "con_generacion_compartida": {
+        "llamadas_modelo": 1,
+        "segundos_api": 51.838430230000085,
+        "input_tokens": 311,
+        "output_tokens": 743,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "llamadas_compilador": 0,
+      "segundos_compilador": 0
+    },
+    "C1": {
+      "incremental": {
+        "llamadas_modelo": 1,
+        "segundos_api": 6.972247089999655,
+        "input_tokens": 717,
+        "output_tokens": 10,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "con_generacion_compartida": {
+        "llamadas_modelo": 2,
+        "segundos_api": 58.81067731999974,
+        "input_tokens": 1028,
+        "output_tokens": 753,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "llamadas_compilador": 0,
+      "segundos_compilador": 0
+    },
+    "C2": {
+      "incremental": {
+        "llamadas_modelo": 1,
+        "segundos_api": 38.75945891400079,
+        "input_tokens": 754,
+        "output_tokens": 565,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "con_generacion_compartida": {
+        "llamadas_modelo": 2,
+        "segundos_api": 90.59788914400087,
+        "input_tokens": 1065,
+        "output_tokens": 1308,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "llamadas_compilador": 2,
+      "segundos_compilador": 3.8908001470008458
+    }
+  }
+}

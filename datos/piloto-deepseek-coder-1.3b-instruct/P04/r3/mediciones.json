@@ -1,0 +1,69 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 5,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Almacen",
+            "location: class ResolucionEnLote"
+          ]
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 5,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Resultado",
+            "location: class ResolucionEnLote"
+          ]
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 10,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Resultado",
+            "location: class ResolucionEnLote"
+          ]
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 15,
+          "mensaje": "package Resultado does not exist",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 22,
+          "mensaje": "package Almacen does not exist",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 23,
+          "mensaje": "package Resultado does not exist",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 30,
+          "mensaje": "package Resultado does not exist",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 32,
+          "mensaje": "package Resultado does not exist",
+          "detalles": []
+        }
+      ]
+    }
+  ]
+}

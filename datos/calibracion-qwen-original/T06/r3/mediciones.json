@@ -1,0 +1,18 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "Fraccion.java",
+          "linea": 82,
+          "mensaje": "incompatible types: possible lossy conversion from long to int",
+          "detalles": []
+        }
+      ]
+    }
+  ]
+}

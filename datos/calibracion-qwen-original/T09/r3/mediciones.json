@@ -1,0 +1,11 @@
+{
+  "C0": [
+    {
+      "compila": true,
+      "superadas": 3,
+      "total": 8,
+      "estado": "FALLOS",
+      "errores": []
+    }
+  ]
+}

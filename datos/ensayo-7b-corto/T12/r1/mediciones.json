@@ -1,0 +1,178 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 9,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Repositorio"
+          ]
+        },
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 16,
+          "mensaje": "method does not override or implement a method from a supertype",
+          "detalles": []
+        },
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 25,
+          "mensaje": "method does not override or implement a method from a supertype",
+          "detalles": []
+        },
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 30,
+          "mensaje": "method does not override or implement a method from a supertype",
+          "detalles": []
+        }
+      ]
+    }
+  ],
+  "C1": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 9,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Repositorio"
+          ]
+        },
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 16,
+          "mensaje": "method does not override or implement a method from a supertype",
+          "detalles": []
+        },
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 25,
+          "mensaje": "method does not override or implement a method from a supertype",
+          "detalles": []
+        },
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 30,
+          "mensaje": "method does not override or implement a method from a supertype",
+          "detalles": []
+        }
+      ]
+    }
+  ],
+  "C2": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 9,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Repositorio"
+          ]
+        },
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 16,
+          "mensaje": "method does not override or implement a method from a supertype",
+          "detalles": []
+        },
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 25,
+          "mensaje": "method does not override or implement a method from a supertype",
+          "detalles": []
+        },
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 30,
+          "mensaje": "method does not override or implement a method from a supertype",
+          "detalles": []
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 9,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Repositorio"
+          ]
+        },
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 16,
+          "mensaje": "method does not override or implement a method from a supertype",
+          "detalles": []
+        },
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 25,
+          "mensaje": "method does not override or implement a method from a supertype",
+          "detalles": []
+        },
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 30,
+          "mensaje": "method does not override or implement a method from a supertype",
+          "detalles": []
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 9,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Repositorio"
+          ]
+        },
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 16,
+          "mensaje": "method does not override or implement a method from a supertype",
+          "detalles": []
+        },
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 25,
+          "mensaje": "method does not override or implement a method from a supertype",
+          "detalles": []
+        },
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 30,
+          "mensaje": "method does not override or implement a method from a supertype",
+          "detalles": []
+        }
+      ]
+    }
+  ]
+}

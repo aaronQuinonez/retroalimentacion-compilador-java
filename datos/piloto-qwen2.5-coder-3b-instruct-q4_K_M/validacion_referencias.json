@@ -1,0 +1,30 @@
+{
+  "P01": {
+    "compila": true,
+    "superadas": 7,
+    "total": 7,
+    "estado": "OK",
+    "errores": []
+  },
+  "P02": {
+    "compila": true,
+    "superadas": 7,
+    "total": 7,
+    "estado": "OK",
+    "errores": []
+  },
+  "P03": {
+    "compila": true,
+    "superadas": 6,
+    "total": 6,
+    "estado": "OK",
+    "errores": []
+  },
+  "P04": {
+    "compila": true,
+    "superadas": 6,
+    "total": 6,
+    "estado": "OK",
+    "errores": []
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "C0": [
+    {
+      "compila": true,
+      "superadas": 6,
+      "total": 6,
+      "estado": "OK",
+      "errores": []
+    }
+  ],
+  "C1": [
+    {
+      "compila": true,
+      "superadas": 6,
+      "total": 6,
+      "estado": "OK",
+      "errores": []
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "AgendaContactos.java",
+          "linea": 41,
+          "mensaje": "no suitable method found for startsWith(String,int,int)",
+          "detalles": []
+        }
+      ]
+    },
+    {
+      "compila": true,
+      "superadas": 2,
+      "total": 6,
+      "estado": "FALLOS",
+      "errores": []
+    }
+  ],
+  "C2": [
+    {
+      "compila": true,
+      "superadas": 6,
+      "total": 6,
+      "estado": "OK",
+      "errores": []
+    }
+  ]
+}

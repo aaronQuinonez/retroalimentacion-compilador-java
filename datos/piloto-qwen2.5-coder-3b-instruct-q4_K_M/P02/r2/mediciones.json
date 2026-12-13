@@ -1,0 +1,312 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 1,
+          "mensaje": "class, interface, enum, or record expected",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 1,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 1,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 3,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 3,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 3,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 6,
+          "mensaje": "class, interface, enum, or record expected",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 7,
+          "mensaje": "class, interface, enum, or record expected",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 8,
+          "mensaje": "class, interface, enum, or record expected",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 42,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 42,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 42,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 44,
+          "mensaje": "illegal character: '#'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 44,
+          "mensaje": "illegal character: '#'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 44,
+          "mensaje": "illegal character: '#'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 44,
+          "mensaje": "class, interface, enum, or record expected",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 44,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 44,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 46,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 46,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 48,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 48,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 49,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 49,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 51,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 51,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 54,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 54,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 55,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 55,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 57,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 57,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 57,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 57,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 59,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 59,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 59,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 59,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 60,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 60,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 60,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 60,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 61,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 61,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 61,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 61,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 61,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 61,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 64,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ConsultaCatalogo.java",
+          "linea": 64,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        }
+      ]
+    }
+  ]
+}

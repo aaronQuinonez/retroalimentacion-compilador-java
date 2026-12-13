@@ -1,0 +1,48 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "CarritoCompras.java",
+          "linea": 15,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: class Producto"
+          ]
+        },
+        {
+          "archivo": "CarritoCompras.java",
+          "linea": 38,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: class Producto"
+          ]
+        },
+        {
+          "archivo": "CarritoCompras.java",
+          "linea": 47,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: class Producto"
+          ]
+        },
+        {
+          "archivo": "CarritoCompras.java",
+          "linea": 57,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable subtotal",
+            "location: class CarritoCompras"
+          ]
+        }
+      ]
+    }
+  ]
+}

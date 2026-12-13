@@ -1,0 +1,79 @@
+{
+  "generacion_compartida": {
+    "llamadas_modelo": 1,
+    "llamadas_con_tokens": 1,
+    "segundos_api": 34.62779029997182,
+    "input_tokens": 298,
+    "output_tokens": 845,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  },
+  "ramas": {
+    "C0": {
+      "incremental": {
+        "llamadas_modelo": 0,
+        "llamadas_con_tokens": 0,
+        "segundos_api": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "con_generacion_compartida": {
+        "llamadas_modelo": 1,
+        "llamadas_con_tokens": 1,
+        "segundos_api": 34.62779029997182,
+        "input_tokens": 298,
+        "output_tokens": 845,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "llamadas_compilador": 0,
+      "segundos_compilador": 0
+    },
+    "C1": {
+      "incremental": {
+        "llamadas_modelo": 1,
+        "llamadas_con_tokens": 1,
+        "segundos_api": 9.245683299988741,
+        "input_tokens": 663,
+        "output_tokens": 224,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "con_generacion_compartida": {
+        "llamadas_modelo": 2,
+        "llamadas_con_tokens": 2,
+        "segundos_api": 43.87347359996056,
+        "input_tokens": 961,
+        "output_tokens": 1069,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "llamadas_compilador": 0,
+      "segundos_compilador": 0
+    },
+    "C2": {
+      "incremental": {
+        "llamadas_modelo": 0,
+        "llamadas_con_tokens": 0,
+        "segundos_api": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "con_generacion_compartida": {
+        "llamadas_modelo": 1,
+        "llamadas_con_tokens": 1,
+        "segundos_api": 34.62779029997182,
+        "input_tokens": 298,
+        "output_tokens": 845,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "llamadas_compilador": 1,
+      "segundos_compilador": 1.6606430999818258
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "CacheLRU.java",
+          "linea": 15,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable capacity",
+            "location: class CacheLRU<K,V>"
+          ]
+        }
+      ]
+    }
+  ],
+  "C1": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "CacheLRU.java",
+          "linea": 15,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable capacity",
+            "location: class CacheLRU<K,V>"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "CacheLRU.java",
+          "linea": 15,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable capacity",
+            "location: class CacheLRU<K,V>"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "CacheLRU.java",
+          "linea": 15,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable capacity",
+            "location: class CacheLRU<K,V>"
+          ]
+        }
+      ]
+    }
+  ]
+}

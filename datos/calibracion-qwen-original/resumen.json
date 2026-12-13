@@ -1,0 +1,33 @@
+{
+  "bloques_previstos": 24,
+  "bloques_completos": 24,
+  "metricas": {
+    "C0": {
+      "N": 24,
+      "TC0": 50.0,
+      "TC": 50.0,
+      "Pass0": 37.5,
+      "Pass1": 37.5,
+      "TPS": 41.14583333333333,
+      "Iter": 0,
+      "Rep": 0,
+      "Reg": 0,
+      "DG": 0,
+      "RepF": 0,
+      "RegF": 0,
+      "DGF": 0,
+      "sin_compilar": 12,
+      "API": 0,
+      "Success": [
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0
+      ],
+      "fallo_inicial_compilacion": 12,
+      "fallo_inicial_compila_pero_no_pasa": 3
+    }
+  }
+}

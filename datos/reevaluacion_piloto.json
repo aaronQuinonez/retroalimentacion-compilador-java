@@ -1,0 +1,1157 @@
+{
+  "metodo": "Respuestas archivadas, sin nuevas llamadas. Extracción de Java sin editar su contenido. JUnit ejecutado en JVM con política que otorga permisos solo a la suite y sus dependencias.",
+  "java": "openjdk 21.0.13.1 2026-11-17",
+  "dependencias": {
+    "org.junit_4.13.2.v20240929-1000.jar": "3efac657139b0b8024748e937e3e1dba71fbdf69fb526c60f504a3fb5490381b",
+    "org.hamcrest_3.0.0.jar": "5d66b6a4a680755cb6ed7cb104fa7835ef644667586ff0737adeb977c39ecdbc"
+  },
+  "referencias": {
+    "P01": {
+      "compila": true,
+      "superadas": 7,
+      "total": 7,
+      "estado": "OK",
+      "errores": []
+    },
+    "P02": {
+      "compila": true,
+      "superadas": 7,
+      "total": 7,
+      "estado": "OK",
+      "errores": []
+    },
+    "P03": {
+      "compila": true,
+      "superadas": 6,
+      "total": 6,
+      "estado": "OK",
+      "errores": []
+    },
+    "P04": {
+      "compila": true,
+      "superadas": 6,
+      "total": 6,
+      "estado": "OK",
+      "errores": []
+    }
+  },
+  "modelos": {
+    "deepseek-coder:1.3b-instruct": {
+      "n": 12,
+      "estados": {
+        "NO_COMPILA": 11,
+        "API_INCOMPATIBLE": 1
+      },
+      "runs": [
+        {
+          "origen": "corridas/piloto-deepseek-coder-1.3b-instruct/P01/r1/generacion.json",
+          "sha256_registro": "1bb6141974101dcba53ab74a5832f2849e8f3e26348a3d6e35dfd525e7e02ad3",
+          "tarea": "P01",
+          "repeticion": "r1",
+          "estado_original": "NO_COMPILA",
+          "compila": false,
+          "superadas": 0,
+          "total": 7,
+          "estado": "NO_COMPILA",
+          "errores": [
+            {
+              "archivo": "BalanceKardex.java",
+              "linea": 4,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Evento",
+                "location: class BalanceKardex"
+              ]
+            },
+            {
+              "archivo": "BalanceKardex.java",
+              "linea": 7,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Evento",
+                "location: class BalanceKardex"
+              ]
+            },
+            {
+              "archivo": "BalanceKardex.java",
+              "linea": 8,
+              "mensaje": "package Evento does not exist",
+              "detalles": []
+            },
+            {
+              "archivo": "BalanceKardex.java",
+              "linea": 9,
+              "mensaje": "package Evento does not exist",
+              "detalles": []
+            },
+            {
+              "archivo": "BalanceKardex.java",
+              "linea": 9,
+              "mensaje": "package Evento does not exist",
+              "detalles": []
+            },
+            {
+              "archivo": "BalanceKardex.java",
+              "linea": 17,
+              "mensaje": "package Evento does not exist",
+              "detalles": []
+            },
+            {
+              "archivo": "BalanceKardex.java",
+              "linea": 18,
+              "mensaje": "package Evento does not exist",
+              "detalles": []
+            },
+            {
+              "archivo": "BalanceKardex.java",
+              "linea": 18,
+              "mensaje": "package Evento does not exist",
+              "detalles": []
+            }
+          ],
+          "sha256_java": "8296d7931a720bf2428d725f8f245224378e1dc5d03945320fefd75a211e4f98"
+        },
+        {
+          "origen": "corridas/piloto-deepseek-coder-1.3b-instruct/P01/r2/generacion.json",
+          "sha256_registro": "20b6f3d7772cbdeae24744f42d5e6cf94cdba075cdc46872af2bac0d53ce862f",
+          "tarea": "P01",
+          "repeticion": "r2",
+          "estado_original": "API_INCOMPATIBLE",
+          "compila": true,
+          "superadas": 0,
+          "total": 7,
+          "estado": "API_INCOMPATIBLE",
+          "errores": [
+            {
+              "archivo": "BalanceKardexTest.java",
+              "linea": 8,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class BalanceKardex",
+                "location: class BalanceKardexTest"
+              ]
+            },
+            {
+              "archivo": "BalanceKardexTest.java",
+              "linea": 8,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class BalanceKardex",
+                "location: class BalanceKardexTest"
+              ]
+            }
+          ],
+          "sha256_java": "21ba01b55bb0f3c7f20f1a603f600ef438af24bd05c09948fe4a36d4d7212eb0"
+        },
+        {
+          "origen": "corridas/piloto-deepseek-coder-1.3b-instruct/P01/r3/generacion.json",
+          "sha256_registro": "9fbd2e5747c6e85682d6541ce284bf199e1eef7e03ad4e26b6f5dc5ccee59551",
+          "tarea": "P01",
+          "repeticion": "r3",
+          "estado_original": "NO_COMPILA",
+          "compila": false,
+          "superadas": 0,
+          "total": 7,
+          "estado": "NO_COMPILA",
+          "errores": [
+            {
+              "archivo": "BalanceKardex.java",
+              "linea": 11,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Evento",
+                "location: class BalanceKardex"
+              ]
+            },
+            {
+              "archivo": "BalanceKardex.java",
+              "linea": 18,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Evento",
+                "location: class BalanceKardex"
+              ]
+            },
+            {
+              "archivo": "BalanceKardex.java",
+              "linea": 19,
+              "mensaje": "package Evento does not exist",
+              "detalles": []
+            },
+            {
+              "archivo": "BalanceKardex.java",
+              "linea": 20,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Entrada",
+                "location: class BalanceKardex"
+              ]
+            },
+            {
+              "archivo": "BalanceKardex.java",
+              "linea": 20,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Entrada",
+                "location: class BalanceKardex"
+              ]
+            },
+            {
+              "archivo": "BalanceKardex.java",
+              "linea": 25,
+              "mensaje": "package Evento does not exist",
+              "detalles": []
+            },
+            {
+              "archivo": "BalanceKardex.java",
+              "linea": 26,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Salida",
+                "location: class BalanceKardex"
+              ]
+            },
+            {
+              "archivo": "BalanceKardex.java",
+              "linea": 26,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Salida",
+                "location: class BalanceKardex"
+              ]
+            }
+          ],
+          "sha256_java": "1d60889dd6d4a54ce5c134873be23a8bc60ab7bd658fbb8b64bf26098692ca0e"
+        },
+        {
+          "origen": "corridas/piloto-deepseek-coder-1.3b-instruct/P02/r1/generacion.json",
+          "sha256_registro": "0b43a3c215f5b1b36877880c7ecf5c0ebfee2d87b3501c7f0dbfbd732de4efbf",
+          "tarea": "P02",
+          "repeticion": "r1",
+          "estado_original": "NO_COMPILA",
+          "compila": false,
+          "superadas": 0,
+          "total": 7,
+          "estado": "NO_COMPILA",
+          "errores": [
+            {
+              "archivo": "ConsultaCatalogo.java",
+              "linea": 24,
+              "mensaje": "incompatible types: Optional<CAP#1> cannot be converted to Optional<T>",
+              "detalles": []
+            },
+            {
+              "archivo": "ConsultaCatalogo.java",
+              "linea": 26,
+              "mensaje": "Exito is abstract; cannot be instantiated",
+              "detalles": []
+            },
+            {
+              "archivo": "ConsultaCatalogo.java",
+              "linea": 27,
+              "mensaje": "Ausente is abstract; cannot be instantiated",
+              "detalles": []
+            },
+            {
+              "archivo": "ConsultaCatalogo.java",
+              "linea": 28,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: method mapError((mensaje)-[...]saje))",
+                "location: class Object"
+              ]
+            },
+            {
+              "archivo": "ConsultaCatalogo.java",
+              "linea": 28,
+              "mensaje": "Error is abstract; cannot be instantiated",
+              "detalles": []
+            }
+          ],
+          "sha256_java": "3f4e41ecfe35e994d0049594a82401704d97475ee2b73255a304fb712a2d5d85"
+        },
+        {
+          "origen": "corridas/piloto-deepseek-coder-1.3b-instruct/P02/r2/generacion.json",
+          "sha256_registro": "9283956288fa9c95d02d3b2ec1c7f50f6c13f65a19de559c495cf3f40a01a37b",
+          "tarea": "P02",
+          "repeticion": "r2",
+          "estado_original": "NO_COMPILA",
+          "compila": false,
+          "superadas": 0,
+          "total": 7,
+          "estado": "NO_COMPILA",
+          "errores": [
+            {
+              "archivo": "ConsultaCatalogo.java",
+              "linea": 4,
+              "mensaje": "package tareas does not exist",
+              "detalles": []
+            },
+            {
+              "archivo": "ConsultaCatalogo.java",
+              "linea": 5,
+              "mensaje": "package tareas does not exist",
+              "detalles": []
+            },
+            {
+              "archivo": "ConsultaCatalogo.java",
+              "linea": 8,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Almacen",
+                "location: class ConsultaCatalogo"
+              ]
+            },
+            {
+              "archivo": "ConsultaCatalogo.java",
+              "linea": 8,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Resultado",
+                "location: class ConsultaCatalogo"
+              ]
+            },
+            {
+              "archivo": "ConsultaCatalogo.java",
+              "linea": 10,
+              "mensaje": "package Resultado does not exist",
+              "detalles": []
+            },
+            {
+              "archivo": "ConsultaCatalogo.java",
+              "linea": 20,
+              "mensaje": "package Resultado does not exist",
+              "detalles": []
+            },
+            {
+              "archivo": "ConsultaCatalogo.java",
+              "linea": 22,
+              "mensaje": "package Resultado does not exist",
+              "detalles": []
+            }
+          ],
+          "sha256_java": "20a5d257913fd7fd838911b8239ea0c5a31511a36c56771c643911a8e131b7ab"
+        },
+        {
+          "origen": "corridas/piloto-deepseek-coder-1.3b-instruct/P02/r3/generacion.json",
+          "sha256_registro": "6648cca7338ce81be8200be006d1e547e570756d773464134d28f3e3cf0baf20",
+          "tarea": "P02",
+          "repeticion": "r3",
+          "estado_original": "NO_COMPILA",
+          "compila": false,
+          "superadas": 0,
+          "total": 7,
+          "estado": "NO_COMPILA",
+          "errores": [
+            {
+              "archivo": "ConsultaCatalogo.java",
+              "linea": 9,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: variable valor"
+              ]
+            },
+            {
+              "archivo": "ConsultaCatalogo.java",
+              "linea": 54,
+              "mensaje": "incompatible types: Optional<CAP#1> cannot be converted to Optional<T>",
+              "detalles": []
+            }
+          ],
+          "sha256_java": "9f1e818cf69aa5a0a04f93d1db205925b3f89a5e171132d3bbb5de50a4fbf4df"
+        },
+        {
+          "origen": "corridas/piloto-deepseek-coder-1.3b-instruct/P03/r1/generacion.json",
+          "sha256_registro": "7494f4058c5c72cd52fecff84707e8ec4ab581c448d436bd2e156fcba4cfe05c",
+          "tarea": "P03",
+          "repeticion": "r1",
+          "estado_original": "NO_COMPILA",
+          "compila": false,
+          "superadas": 0,
+          "total": 6,
+          "estado": "NO_COMPILA",
+          "errores": [
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 1,
+              "mensaje": "package tareas does not exist",
+              "detalles": []
+            },
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 2,
+              "mensaje": "package tareas does not exist",
+              "detalles": []
+            },
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 10,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Oferta",
+                "location: class SeleccionOfertas"
+              ]
+            },
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 10,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Oferta",
+                "location: class SeleccionOfertas"
+              ]
+            },
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 15,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Oferta",
+                "location: class SeleccionOfertas"
+              ]
+            },
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 17,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Oferta",
+                "location: class SeleccionOfertas"
+              ]
+            },
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 20,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: variable Oferta",
+                "location: class SeleccionOfertas"
+              ]
+            }
+          ],
+          "sha256_java": "9cc515287686f45f991e7d01ed358d99b564392951befb9e94e8faa23e9547fb"
+        },
+        {
+          "origen": "corridas/piloto-deepseek-coder-1.3b-instruct/P03/r2/generacion.json",
+          "sha256_registro": "fb182ab066a8b901c69e2c9ac5926820ccd82c19f68b2bab0be96fe3a7bc74c1",
+          "tarea": "P03",
+          "repeticion": "r2",
+          "estado_original": "NO_COMPILA",
+          "compila": false,
+          "superadas": 0,
+          "total": 6,
+          "estado": "NO_COMPILA",
+          "errores": [
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 8,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Oferta",
+                "location: class SeleccionOfertas"
+              ]
+            },
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 8,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Oferta",
+                "location: class SeleccionOfertas"
+              ]
+            },
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 13,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Oferta",
+                "location: class SeleccionOfertas"
+              ]
+            }
+          ],
+          "sha256_java": "1abad7f0ea09918b3e6ed54525636de10a878d5793984d0bdacb395d70da04e6"
+        },
+        {
+          "origen": "corridas/piloto-deepseek-coder-1.3b-instruct/P03/r3/generacion.json",
+          "sha256_registro": "4648a01d8fa31c806a63f3386a342f5f3d36140234f53b32d260be96214e0036",
+          "tarea": "P03",
+          "repeticion": "r3",
+          "estado_original": "NO_COMPILA",
+          "compila": false,
+          "superadas": 0,
+          "total": 6,
+          "estado": "NO_COMPILA",
+          "errores": [
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 6,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Oferta",
+                "location: class SeleccionOfertas"
+              ]
+            },
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 6,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Oferta",
+                "location: class SeleccionOfertas"
+              ]
+            },
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 12,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: variable Comparator",
+                "location: class SeleccionOfertas"
+              ]
+            },
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 12,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: variable Oferta",
+                "location: class SeleccionOfertas"
+              ]
+            },
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 13,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: variable Oferta",
+                "location: class SeleccionOfertas"
+              ]
+            },
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 14,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: variable Oferta",
+                "location: class SeleccionOfertas"
+              ]
+            }
+          ],
+          "sha256_java": "97802c19ea6b813ffbc0df5f7253578a4ee8d3acd976620e3cec54efb8f0182a"
+        },
+        {
+          "origen": "corridas/piloto-deepseek-coder-1.3b-instruct/P04/r1/generacion.json",
+          "sha256_registro": "6c55acd4ddcd26554886aca7da3b65b1d523449e8bed71fc34131a1ddf574da1",
+          "tarea": "P04",
+          "repeticion": "r1",
+          "estado_original": "NO_COMPILA",
+          "compila": false,
+          "superadas": 0,
+          "total": 6,
+          "estado": "NO_COMPILA",
+          "errores": [
+            {
+              "archivo": "ResolucionEnLote.java",
+              "linea": 58,
+              "mensaje": "interface expected here",
+              "detalles": []
+            },
+            {
+              "archivo": "ResolucionEnLote.java",
+              "linea": 21,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Fallo",
+                "location: interface Almacen"
+              ]
+            },
+            {
+              "archivo": "ResolucionEnLote.java",
+              "linea": 26,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: method newInstance()",
+                "location: class Ausente"
+              ]
+            },
+            {
+              "archivo": "ResolucionEnLote.java",
+              "linea": 29,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: method newInstance(T)",
+                "location: class Exito"
+              ]
+            },
+            {
+              "archivo": "ResolucionEnLote.java",
+              "linea": 55,
+              "mensaje": "incompatible types: Fallo cannot be converted to Throwable",
+              "detalles": []
+            }
+          ],
+          "sha256_java": "9397d279893ecde837a298842e0898c453c30ff1d47bbe3b3ba62d70a4c16981"
+        },
+        {
+          "origen": "corridas/piloto-deepseek-coder-1.3b-instruct/P04/r2/generacion.json",
+          "sha256_registro": "1e5b99e20651742afcbcea43cd6c252e9511e375e2c6d925f4d6a19516ca7376",
+          "tarea": "P04",
+          "repeticion": "r2",
+          "estado_original": "NO_COMPILA",
+          "compila": false,
+          "superadas": 0,
+          "total": 6,
+          "estado": "NO_COMPILA",
+          "errores": [
+            {
+              "archivo": "ResolucionEnLote.java",
+              "linea": 5,
+              "mensaje": "'(' expected",
+              "detalles": []
+            },
+            {
+              "archivo": "ResolucionEnLote.java",
+              "linea": 5,
+              "mensaje": "',', ')', or '[' expected",
+              "detalles": []
+            }
+          ],
+          "sha256_java": "93d5bfaa0fb4fa202256ed763f37f946f8d86d8187ebfc6793024a55935de71d"
+        },
+        {
+          "origen": "corridas/piloto-deepseek-coder-1.3b-instruct/P04/r3/generacion.json",
+          "sha256_registro": "e41bceeaa8ac3b3068f583410df92aaf00e1b86a06fa5f8d831b0388e7ad06f8",
+          "tarea": "P04",
+          "repeticion": "r3",
+          "estado_original": "NO_COMPILA",
+          "compila": false,
+          "superadas": 0,
+          "total": 6,
+          "estado": "NO_COMPILA",
+          "errores": [
+            {
+              "archivo": "ResolucionEnLote.java",
+              "linea": 5,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Almacen",
+                "location: class ResolucionEnLote"
+              ]
+            },
+            {
+              "archivo": "ResolucionEnLote.java",
+              "linea": 5,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Resultado",
+                "location: class ResolucionEnLote"
+              ]
+            },
+            {
+              "archivo": "ResolucionEnLote.java",
+              "linea": 10,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Resultado",
+                "location: class ResolucionEnLote"
+              ]
+            },
+            {
+              "archivo": "ResolucionEnLote.java",
+              "linea": 15,
+              "mensaje": "package Resultado does not exist",
+              "detalles": []
+            },
+            {
+              "archivo": "ResolucionEnLote.java",
+              "linea": 22,
+              "mensaje": "package Almacen does not exist",
+              "detalles": []
+            },
+            {
+              "archivo": "ResolucionEnLote.java",
+              "linea": 23,
+              "mensaje": "package Resultado does not exist",
+              "detalles": []
+            },
+            {
+              "archivo": "ResolucionEnLote.java",
+              "linea": 30,
+              "mensaje": "package Resultado does not exist",
+              "detalles": []
+            },
+            {
+              "archivo": "ResolucionEnLote.java",
+              "linea": 32,
+              "mensaje": "package Resultado does not exist",
+              "detalles": []
+            }
+          ],
+          "sha256_java": "8631c08bfe4d8ba888a18e7ac8f2478b1b16f1715916264b1926cf4d17400a2b"
+        }
+      ]
+    },
+    "qwen2.5-coder:3b-instruct-q4_K_M": {
+      "n": 12,
+      "estados": {
+        "NO_COMPILA": 9,
+        "API_INCOMPATIBLE": 2,
+        "SIN_ARCHIVO_JAVA": 1
+      },
+      "runs": [
+        {
+          "origen": "corridas/piloto-qwen2.5-coder-3b-instruct-q4_K_M/P01/r1/generacion.json",
+          "sha256_registro": "9b2ff3cdd3470c8f3cec4f6e23c3bf7a8d68defd573c90bb6600e86bf91b5c6a",
+          "tarea": "P01",
+          "repeticion": "r1",
+          "estado_original": "NO_COMPILA",
+          "compila": false,
+          "superadas": 0,
+          "total": 7,
+          "estado": "NO_COMPILA",
+          "errores": [
+            {
+              "archivo": "BalanceKardex.java",
+              "linea": 53,
+              "mensaje": "Entrada is not abstract and does not override abstract method getUnidades() in Evento",
+              "detalles": []
+            },
+            {
+              "archivo": "BalanceKardex.java",
+              "linea": 55,
+              "mensaje": "Salida is not abstract and does not override abstract method getUnidades() in Evento",
+              "detalles": []
+            }
+          ],
+          "sha256_java": "070f63d51d642ab500fc964720d4abfa2691d8dc757885464391c98e5fcd1d63"
+        },
+        {
+          "origen": "corridas/piloto-qwen2.5-coder-3b-instruct-q4_K_M/P01/r2/generacion.json",
+          "sha256_registro": "286c1a182e8658978a47289cb69604360c63cf3c0fe2cc307d9bb94bf2927c55",
+          "tarea": "P01",
+          "repeticion": "r2",
+          "estado_original": "NO_COMPILA",
+          "compila": false,
+          "superadas": 0,
+          "total": 7,
+          "estado": "NO_COMPILA",
+          "errores": [
+            {
+              "archivo": "BalanceKardex.java",
+              "linea": 13,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Evento",
+                "location: class BalanceKardex"
+              ]
+            },
+            {
+              "archivo": "BalanceKardex.java",
+              "linea": 18,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Evento",
+                "location: class BalanceKardex"
+              ]
+            }
+          ],
+          "sha256_java": "e371f425d849d9d67af4d4e8906e84286aea4de0c9043fbc2da835e7663b2992"
+        },
+        {
+          "origen": "corridas/piloto-qwen2.5-coder-3b-instruct-q4_K_M/P01/r3/generacion.json",
+          "sha256_registro": "544f8d7ac58c85366cc1db71ae1e8ec7f4c234bc4e7116e635cbe6e2039bd61a",
+          "tarea": "P01",
+          "repeticion": "r3",
+          "estado_original": "NO_COMPILA",
+          "compila": true,
+          "superadas": 0,
+          "total": 7,
+          "estado": "API_INCOMPATIBLE",
+          "errores": [
+            {
+              "archivo": "BalanceKardexTest.java",
+              "linea": 10,
+              "mensaje": "incompatible types: inference variable E has incompatible bounds",
+              "detalles": []
+            },
+            {
+              "archivo": "BalanceKardexTest.java",
+              "linea": 13,
+              "mensaje": "incompatible types: inference variable E has incompatible bounds",
+              "detalles": []
+            },
+            {
+              "archivo": "BalanceKardexTest.java",
+              "linea": 14,
+              "mensaje": "incompatible types: inference variable E has incompatible bounds",
+              "detalles": []
+            },
+            {
+              "archivo": "BalanceKardexTest.java",
+              "linea": 15,
+              "mensaje": "incompatible types: inference variable E has incompatible bounds",
+              "detalles": []
+            },
+            {
+              "archivo": "BalanceKardexTest.java",
+              "linea": 16,
+              "mensaje": "incompatible types: inference variable E has incompatible bounds",
+              "detalles": []
+            },
+            {
+              "archivo": "BalanceKardexTest.java",
+              "linea": 18,
+              "mensaje": "incompatible types: inference variable T has incompatible bounds",
+              "detalles": []
+            }
+          ],
+          "sha256_java": "49a5dbdf7909024422f4993f319a71c43fcb4f8d8cb7db1a94ca5f7aa67b44df"
+        },
+        {
+          "origen": "corridas/piloto-qwen2.5-coder-3b-instruct-q4_K_M/P02/r1/generacion.json",
+          "sha256_registro": "0dc2bbfa7bc521e8c23cad43cc96b522a38955a3bbb8c2196654f1dc83a0688a",
+          "tarea": "P02",
+          "repeticion": "r1",
+          "estado_original": "NO_COMPILA",
+          "compila": false,
+          "superadas": 0,
+          "total": 7,
+          "estado": "NO_COMPILA",
+          "errores": [
+            {
+              "archivo": "ConsultaCatalogo.java",
+              "linea": 23,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: method exception()",
+                "location: variable optional of type Optional<? extends T>"
+              ]
+            }
+          ],
+          "sha256_java": "6fe1c9fa9ba89914bedb8d8eb2db0bf0e7ef3ca118966ea8816d5fed4a42dc2a"
+        },
+        {
+          "origen": "corridas/piloto-qwen2.5-coder-3b-instruct-q4_K_M/P02/r2/generacion.json",
+          "sha256_registro": "a40ed832012cf2d54a7ff24235082b0c09710ada0b5e2cd34d2132c9c654d5de",
+          "tarea": "P02",
+          "repeticion": "r2",
+          "estado_original": "NO_COMPILA",
+          "compila": false,
+          "superadas": 0,
+          "total": 7,
+          "estado": "NO_COMPILA",
+          "errores": [
+            {
+              "archivo": "ConsultaCatalogo.java",
+              "linea": 22,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: method getInstance()",
+                "location: class Ausente"
+              ]
+            },
+            {
+              "archivo": "ConsultaCatalogo.java",
+              "linea": 24,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: method getCause()",
+                "location: variable result of type Optional<? extends T>"
+              ]
+            }
+          ],
+          "sha256_java": "3054b98a3417838b4be7aeb2de0da855a9bf2441e4c188d3c586ed949b3cde2a"
+        },
+        {
+          "origen": "corridas/piloto-qwen2.5-coder-3b-instruct-q4_K_M/P02/r3/generacion.json",
+          "sha256_registro": "2daadf7e19164c6308e8391649a8381409467b6ded679bf73f6bdc4bb92cf444",
+          "tarea": "P02",
+          "repeticion": "r3",
+          "estado_original": "NO_COMPILA",
+          "compila": false,
+          "superadas": 0,
+          "total": 7,
+          "estado": "NO_COMPILA",
+          "errores": [
+            {
+              "archivo": "ConsultaCatalogo.java",
+              "linea": 10,
+              "mensaje": "'{' expected",
+              "detalles": []
+            },
+            {
+              "archivo": "ConsultaCatalogo.java",
+              "linea": 10,
+              "mensaje": "class, interface, enum, or record expected",
+              "detalles": []
+            }
+          ],
+          "sha256_java": "4a81dc5b3984f11359b865edf4ed550cda1e5c58bd86be11613215cbd02828b3"
+        },
+        {
+          "origen": "corridas/piloto-qwen2.5-coder-3b-instruct-q4_K_M/P03/r1/generacion.json",
+          "sha256_registro": "aced33a5d09bc45e5a39ca8508b1a2b31b002d75d58d6cd84cbfc56b68afdb7d",
+          "tarea": "P03",
+          "repeticion": "r1",
+          "estado_original": "NO_COMPILA",
+          "compila": false,
+          "superadas": 0,
+          "total": 6,
+          "estado": "NO_COMPILA",
+          "errores": [
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 12,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Oferta",
+                "location: class SeleccionOfertas"
+              ]
+            },
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 12,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Oferta",
+                "location: class SeleccionOfertas"
+              ]
+            },
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 28,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Oferta",
+                "location: class SeleccionOfertas"
+              ]
+            },
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 22,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: variable Oferta",
+                "location: class SeleccionOfertas"
+              ]
+            },
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 23,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: variable Oferta",
+                "location: class SeleccionOfertas"
+              ]
+            },
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 24,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: variable Oferta",
+                "location: class SeleccionOfertas"
+              ]
+            }
+          ],
+          "sha256_java": "07a2fb431ff40707b843e7180df8ed5608a62321cbac4686e91b9357801ee518"
+        },
+        {
+          "origen": "corridas/piloto-qwen2.5-coder-3b-instruct-q4_K_M/P03/r2/generacion.json",
+          "sha256_registro": "e09cdf461479d2f25358b49def0f96fc6458c1cdaf636b64b232af0bc091f752",
+          "tarea": "P03",
+          "repeticion": "r2",
+          "estado_original": "NO_COMPILA",
+          "compila": true,
+          "superadas": 0,
+          "total": 6,
+          "estado": "API_INCOMPATIBLE",
+          "errores": [
+            {
+              "archivo": "SeleccionOfertasTest.java",
+              "linea": 10,
+              "mensaje": "incompatible types: inference variable E has incompatible bounds",
+              "detalles": []
+            },
+            {
+              "archivo": "SeleccionOfertasTest.java",
+              "linea": 11,
+              "mensaje": "incompatible types: inference variable E has incompatible bounds",
+              "detalles": []
+            },
+            {
+              "archivo": "SeleccionOfertasTest.java",
+              "linea": 12,
+              "mensaje": "incompatible types: inference variable E has incompatible bounds",
+              "detalles": []
+            },
+            {
+              "archivo": "SeleccionOfertasTest.java",
+              "linea": 13,
+              "mensaje": "incompatible types: inference variable E has incompatible bounds",
+              "detalles": []
+            },
+            {
+              "archivo": "SeleccionOfertasTest.java",
+              "linea": 14,
+              "mensaje": "incompatible types: inference variable E has incompatible bounds",
+              "detalles": []
+            },
+            {
+              "archivo": "SeleccionOfertasTest.java",
+              "linea": 15,
+              "mensaje": "incompatible types: inference variable E has incompatible bounds",
+              "detalles": []
+            }
+          ],
+          "sha256_java": "7c6375cc4083b1e5907fdc02210776c166f851594bccbaecf97470f417cedd79"
+        },
+        {
+          "origen": "corridas/piloto-qwen2.5-coder-3b-instruct-q4_K_M/P03/r3/generacion.json",
+          "sha256_registro": "ba3dabfe47b96b624fc38e909ddba1946ccad72de193ace1dd1b2d234d6fa451",
+          "tarea": "P03",
+          "repeticion": "r3",
+          "estado_original": "NO_COMPILA",
+          "compila": false,
+          "superadas": 0,
+          "total": 6,
+          "estado": "NO_COMPILA",
+          "errores": [
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 9,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Oferta",
+                "location: class SeleccionOfertas"
+              ]
+            },
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 9,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Oferta",
+                "location: class SeleccionOfertas"
+              ]
+            },
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 16,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Oferta",
+                "location: class SeleccionOfertas"
+              ]
+            },
+            {
+              "archivo": "SeleccionOfertas.java",
+              "linea": 17,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Oferta",
+                "location: class SeleccionOfertas"
+              ]
+            }
+          ],
+          "sha256_java": "04963cf7856774fa9b84c0635c0e7b099bc674a9e534abedb5305fe1e438e8d8"
+        },
+        {
+          "origen": "corridas/piloto-qwen2.5-coder-3b-instruct-q4_K_M/P04/r1/generacion.json",
+          "sha256_registro": "7fa84dfda1ebab736ec6f53e5bd5bee764ff5e0894896fef0a4f7d77614a88a0",
+          "tarea": "P04",
+          "repeticion": "r1",
+          "estado_original": "NO_COMPILA",
+          "estado": "SIN_ARCHIVO_JAVA",
+          "explicacion": "Respuesta sin un archivo Java reconocible"
+        },
+        {
+          "origen": "corridas/piloto-qwen2.5-coder-3b-instruct-q4_K_M/P04/r2/generacion.json",
+          "sha256_registro": "960c3059fa539d1ad9541fbdbccc5f30c8aa3278a2df3911e6744698dabace81",
+          "tarea": "P04",
+          "repeticion": "r2",
+          "estado_original": "NO_COMPILA",
+          "compila": false,
+          "superadas": 0,
+          "total": 6,
+          "estado": "NO_COMPILA",
+          "errores": [
+            {
+              "archivo": "ResolucionEnLote.java",
+              "linea": 7,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: class Almacen",
+                "location: class ResolucionEnLote<T>"
+              ]
+            },
+            {
+              "archivo": "ResolucionEnLote.java",
+              "linea": 31,
+              "mensaje": "incompatible types: Optional<T> cannot be converted to T",
+              "detalles": []
+            },
+            {
+              "archivo": "ResolucionEnLote.java",
+              "linea": 41,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: method getKey()",
+                "location: variable entry of type INT#1"
+              ]
+            },
+            {
+              "archivo": "ResolucionEnLote.java",
+              "linea": 42,
+              "mensaje": "cannot find symbol",
+              "detalles": [
+                "symbol: method getValue()",
+                "location: variable entry of type INT#1"
+              ]
+            }
+          ],
+          "sha256_java": "83d9e2c1a82fecfc91015e78079bb5f9ff2105a71d07398767eb3cd0feff8a91"
+        },
+        {
+          "origen": "corridas/piloto-qwen2.5-coder-3b-instruct-q4_K_M/P04/r3/generacion.json",
+          "sha256_registro": "b06b54b590dc8ab07f456844dbb765228d1f02f549d8f7cfe12afbcfc47b237c",
+          "tarea": "P04",
+          "repeticion": "r3",
+          "estado_original": "NO_COMPILA",
+          "compila": false,
+          "superadas": 0,
+          "total": 6,
+          "estado": "NO_COMPILA",
+          "errores": [
+            {
+              "archivo": "ResolucionEnLote.java",
+              "linea": 31,
+              "mensaje": "illegal start of expression",
+              "detalles": []
+            },
+            {
+              "archivo": "ResolucionEnLote.java",
+              "linea": 33,
+              "mensaje": "illegal start of expression",
+              "detalles": []
+            },
+            {
+              "archivo": "ResolucionEnLote.java",
+              "linea": 33,
+              "mensaje": "-> expected",
+              "detalles": []
+            },
+            {
+              "archivo": "ResolucionEnLote.java",
+              "linea": 36,
+              "mensaje": "illegal start of expression",
+              "detalles": []
+            }
+          ],
+          "sha256_java": "a8127d0260039cc8fb601cafc184e4d087ffe113348669dda49768031dbb31bd"
+        }
+      ]
+    }
+  }
+}

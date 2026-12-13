@@ -1,0 +1,236 @@
+{
+  "K": 2,
+  "bloques_esperados": 24,
+  "bloques_con_registro": 24,
+  "pares_C1_C2": 21,
+  "tareas_con_pares": 12,
+  "por_condicion": {
+    "C0": {
+      "N": 21,
+      "TC0": 85.71428571428571,
+      "TC": 85.71428571428571,
+      "Pass0": 57.14285714285714,
+      "Pass1": 57.14285714285714,
+      "TPS": 76.30385487528345,
+      "Iter": 0,
+      "Rep": 0,
+      "Reg": 0,
+      "DG": 0,
+      "RepF": 0,
+      "RegF": 0,
+      "DGF": 0,
+      "sin_compilar": 3,
+      "API": 0,
+      "Success": [
+        85.71428571428571,
+        85.71428571428571,
+        85.71428571428571
+      ],
+      "fallo_inicial_compilacion": 3,
+      "fallo_inicial_compila_pero_no_pasa": 6
+    },
+    "C1": {
+      "N": 21,
+      "TC0": 85.71428571428571,
+      "TC": 85.71428571428571,
+      "Pass0": 57.14285714285714,
+      "Pass1": 47.61904761904761,
+      "TPS": 74.82993197278911,
+      "Iter": 0.7142857142857143,
+      "Rep": 0,
+      "Reg": 0,
+      "DG": 0,
+      "RepF": 0,
+      "RegF": 2,
+      "DGF": -9.523809523809524,
+      "sin_compilar": 3,
+      "API": 0,
+      "Success": [
+        85.71428571428571,
+        85.71428571428571,
+        85.71428571428571
+      ],
+      "fallo_inicial_compilacion": 3,
+      "fallo_inicial_compila_pero_no_pasa": 6
+    },
+    "C2": {
+      "N": 21,
+      "TC0": 85.71428571428571,
+      "TC": 85.71428571428571,
+      "Pass0": 57.14285714285714,
+      "Pass1": 57.14285714285714,
+      "TPS": 76.30385487528345,
+      "Iter": 0.2857142857142857,
+      "Rep": 0,
+      "Reg": 0,
+      "DG": 0,
+      "RepF": 0,
+      "RegF": 0,
+      "DGF": 0,
+      "sin_compilar": 3,
+      "API": 0,
+      "Success": [
+        85.71428571428571,
+        85.71428571428571,
+        85.71428571428571
+      ],
+      "fallo_inicial_compilacion": 3,
+      "fallo_inicial_compila_pero_no_pasa": 6
+    }
+  },
+  "pares_comunes": {
+    "C0": {
+      "N": 21,
+      "TC0": 85.71428571428571,
+      "TC": 85.71428571428571,
+      "Pass0": 57.14285714285714,
+      "Pass1": 57.14285714285714,
+      "TPS": 76.30385487528345,
+      "Iter": 0,
+      "Rep": 0,
+      "Reg": 0,
+      "DG": 0,
+      "RepF": 0,
+      "RegF": 0,
+      "DGF": 0,
+      "sin_compilar": 3,
+      "API": 0,
+      "Success": [
+        85.71428571428571,
+        85.71428571428571,
+        85.71428571428571
+      ],
+      "fallo_inicial_compilacion": 3,
+      "fallo_inicial_compila_pero_no_pasa": 6
+    },
+    "C1": {
+      "N": 21,
+      "TC0": 85.71428571428571,
+      "TC": 85.71428571428571,
+      "Pass0": 57.14285714285714,
+      "Pass1": 47.61904761904761,
+      "TPS": 74.82993197278911,
+      "Iter": 0.7142857142857143,
+      "Rep": 0,
+      "Reg": 0,
+      "DG": 0,
+      "RepF": 0,
+      "RegF": 2,
+      "DGF": -9.523809523809524,
+      "sin_compilar": 3,
+      "API": 0,
+      "Success": [
+        85.71428571428571,
+        85.71428571428571,
+        85.71428571428571
+      ],
+      "fallo_inicial_compilacion": 3,
+      "fallo_inicial_compila_pero_no_pasa": 6
+    },
+    "C2": {
+      "N": 21,
+      "TC0": 85.71428571428571,
+      "TC": 85.71428571428571,
+      "Pass0": 57.14285714285714,
+      "Pass1": 57.14285714285714,
+      "TPS": 76.30385487528345,
+      "Iter": 0.2857142857142857,
+      "Rep": 0,
+      "Reg": 0,
+      "DG": 0,
+      "RepF": 0,
+      "RegF": 0,
+      "DGF": 0,
+      "sin_compilar": 3,
+      "API": 0,
+      "Success": [
+        85.71428571428571,
+        85.71428571428571,
+        85.71428571428571
+      ],
+      "fallo_inicial_compilacion": 3,
+      "fallo_inicial_compila_pero_no_pasa": 6
+    }
+  },
+  "primera_compilacion_en_pares": {
+    "C0": {
+      "0": 18,
+      "sin_compilar": 3
+    },
+    "C1": {
+      "0": 18,
+      "sin_compilar": 3
+    },
+    "C2": {
+      "0": 18,
+      "sin_compilar": 3
+    }
+  },
+  "incidentes": {
+    "generacion": {
+      "Respuesta sin un único bloque para la clase solicitada": 3
+    }
+  },
+  "consumo_incremental_en_pares": {
+    "C0": {
+      "bloques_con_telemetria": 21,
+      "medias_por_bloque": {
+        "llamadas_modelo": 0,
+        "llamadas_con_tokens": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "segundos_api": 0,
+        "llamadas_compilador": 0,
+        "segundos_compilador": 0
+      }
+    },
+    "C1": {
+      "bloques_con_telemetria": 21,
+      "medias_por_bloque": {
+        "llamadas_modelo": 2.142857142857143,
+        "llamadas_con_tokens": 2.142857142857143,
+        "input_tokens": 2490.5238095238096,
+        "output_tokens": 1232.3333333333333,
+        "segundos_api": 59.11427788570429,
+        "llamadas_compilador": 0,
+        "segundos_compilador": 0
+      }
+    },
+    "C2": {
+      "bloques_con_telemetria": 21,
+      "medias_por_bloque": {
+        "llamadas_modelo": 0.2857142857142857,
+        "llamadas_con_tokens": 0.2857142857142857,
+        "input_tokens": 244.1904761904762,
+        "output_tokens": 132.61904761904762,
+        "segundos_api": 6.404224523807422,
+        "llamadas_compilador": 1.2857142857142858,
+        "segundos_compilador": 3.1825048047605726
+      }
+    }
+  },
+  "contrastes_C2_menos_C1": {
+    "H1_compilacion_pp": {
+      "diferencia_media_por_tarea": 0.0,
+      "bloques_diferencia_positiva": 0,
+      "bloques_diferencia_negativa": 0,
+      "tareas_con_diferencia_media_no_nula": 0,
+      "p_exacto_bilateral_por_tarea": null
+    },
+    "H2_pass1_pp": {
+      "diferencia_media_por_tarea": 8.333333333333334,
+      "bloques_diferencia_positiva": 2,
+      "bloques_diferencia_negativa": 0,
+      "tareas_con_diferencia_media_no_nula": 2,
+      "p_exacto_bilateral_por_tarea": 0.5,
+      "p_holm_tres_hipotesis": 1
+    },
+    "H3_iteraciones_hasta_compilar": {
+      "diferencia_media_por_tarea": 0.0,
+      "bloques_diferencia_positiva": 0,
+      "bloques_diferencia_negativa": 0,
+      "tareas_con_diferencia_media_no_nula": 0,
+      "p_exacto_bilateral_por_tarea": null
+    }
+  }
+}

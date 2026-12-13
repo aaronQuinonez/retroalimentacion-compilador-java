@@ -1,0 +1,6 @@
+{
+  "C1": {
+    "error": "C1 no emitió un veredicto válido",
+    "tipo": "ValueError"
+  }
+}

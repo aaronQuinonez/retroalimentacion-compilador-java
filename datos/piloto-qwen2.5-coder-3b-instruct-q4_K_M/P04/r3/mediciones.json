@@ -1,0 +1,228 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 1,
+          "mensaje": "class, interface, enum, or record expected",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 1,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 1,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 3,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 3,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 3,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 6,
+          "mensaje": "class, interface, enum, or record expected",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 7,
+          "mensaje": "class, interface, enum, or record expected",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 8,
+          "mensaje": "class, interface, enum, or record expected",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 9,
+          "mensaje": "class, interface, enum, or record expected",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 34,
+          "mensaje": "illegal start of expression",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 36,
+          "mensaje": "illegal start of expression",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 36,
+          "mensaje": "-> expected",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 39,
+          "mensaje": "illegal start of expression",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 47,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 47,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 47,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 49,
+          "mensaje": "class, interface, enum, or record expected",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 50,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 50,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 50,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 50,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 52,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 52,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 52,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 52,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 52,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 52,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 56,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 56,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 56,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 56,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 56,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 56,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 60,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 60,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        }
+      ]
+    }
+  ]
+}

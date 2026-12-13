@@ -1,0 +1,41 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "AgendaContactos.java",
+          "linea": 9,
+          "mensaje": "cannot infer type arguments for HashMap<>",
+          "detalles": []
+        }
+      ]
+    }
+  ],
+  "C2": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "AgendaContactos.java",
+          "linea": 9,
+          "mensaje": "cannot infer type arguments for HashMap<>",
+          "detalles": []
+        }
+      ]
+    },
+    {
+      "compila": true,
+      "superadas": 6,
+      "total": 6,
+      "estado": "OK",
+      "errores": []
+    }
+  ]
+}

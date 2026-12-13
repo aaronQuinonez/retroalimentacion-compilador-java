@@ -1,0 +1,58 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "HistorialEventos.java",
+          "linea": 7,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Reloj",
+            "location: class HistorialEventos"
+          ]
+        },
+        {
+          "archivo": "HistorialEventos.java",
+          "linea": 11,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Reloj",
+            "location: class HistorialEventos"
+          ]
+        }
+      ]
+    }
+  ],
+  "C1": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "HistorialEventos.java",
+          "linea": 7,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Reloj",
+            "location: class HistorialEventos"
+          ]
+        },
+        {
+          "archivo": "HistorialEventos.java",
+          "linea": 11,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Reloj",
+            "location: class HistorialEventos"
+          ]
+        }
+      ]
+    }
+  ]
+}

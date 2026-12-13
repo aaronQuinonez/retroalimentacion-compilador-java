@@ -1,0 +1,30 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 1,
+          "mensaje": "class, interface, enum, or record expected",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 1,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "ResolucionEnLote.java",
+          "linea": 1,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        }
+      ]
+    }
+  ]
+}

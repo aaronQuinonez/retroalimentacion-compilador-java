@@ -1,0 +1,93 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 26,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class NoSuchElementException",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 30,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getStock()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 40,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class NoSuchElementException",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 44,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getStock()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 48,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getStock()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 53,
+          "mensaje": "invalid method reference",
+          "detalles": [
+            "symbol: method getStock()",
+            "location: class Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 59,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getStock()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 68,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getStock()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 69,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getStock()",
+            "location: variable producto of type Producto"
+          ]
+        }
+      ]
+    }
+  ]
+}

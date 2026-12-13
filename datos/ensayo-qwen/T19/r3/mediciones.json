@@ -1,0 +1,585 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 25,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Optional",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 27,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class NoSuchElementException",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 42,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Optional",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 44,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class NoSuchElementException",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 59,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Optional",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 65,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 71,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 82,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 83,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        }
+      ]
+    }
+  ],
+  "C1": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 25,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Optional",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 27,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class NoSuchElementException",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 42,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Optional",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 44,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class NoSuchElementException",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 59,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Optional",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 65,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 71,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 82,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 83,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        }
+      ]
+    }
+  ],
+  "C2": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 25,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Optional",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 27,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class NoSuchElementException",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 42,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Optional",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 44,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class NoSuchElementException",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 59,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Optional",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 65,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 71,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 82,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 83,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 28,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class NoSuchElementException",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 45,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class NoSuchElementException",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 66,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 72,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 83,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 84,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 28,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class NoSuchElementException",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 45,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class NoSuchElementException",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 66,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 72,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 83,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 84,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 28,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class NoSuchElementException",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 45,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class NoSuchElementException",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 66,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 72,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 83,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 84,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 28,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class NoSuchElementException",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 45,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class NoSuchElementException",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 66,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 72,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 83,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 84,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 28,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class NoSuchElementException",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 45,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class NoSuchElementException",
+            "location: class InventarioAlmacen"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 66,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 72,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 83,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        },
+        {
+          "archivo": "InventarioAlmacen.java",
+          "linea": 84,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method getCantidad()",
+            "location: variable producto of type Producto"
+          ]
+        }
+      ]
+    }
+  ]
+}

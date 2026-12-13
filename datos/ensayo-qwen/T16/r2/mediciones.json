@@ -1,0 +1,226 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "CalculadoraPedido.java",
+          "linea": 6,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Pedido",
+            "location: class CalculadoraPedido"
+          ]
+        },
+        {
+          "archivo": "CalculadoraPedido.java",
+          "linea": 17,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Pedido",
+            "location: class CalculadoraPedido"
+          ]
+        },
+        {
+          "archivo": "CalculadoraPedido.java",
+          "linea": 25,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Pedido",
+            "location: class CalculadoraPedido"
+          ]
+        },
+        {
+          "archivo": "CalculadoraPedido.java",
+          "linea": 34,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Pedido",
+            "location: class CalculadoraPedido"
+          ]
+        },
+        {
+          "archivo": "CalculadoraPedido.java",
+          "linea": 44,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Pedido",
+            "location: class CalculadoraPedido"
+          ]
+        },
+        {
+          "archivo": "CalculadoraPedido.java",
+          "linea": 11,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class LineaPedido",
+            "location: class CalculadoraPedido"
+          ]
+        },
+        {
+          "archivo": "CalculadoraPedido.java",
+          "linea": 49,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class LineaPedido",
+            "location: class CalculadoraPedido"
+          ]
+        }
+      ]
+    }
+  ],
+  "C2": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "CalculadoraPedido.java",
+          "linea": 6,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Pedido",
+            "location: class CalculadoraPedido"
+          ]
+        },
+        {
+          "archivo": "CalculadoraPedido.java",
+          "linea": 17,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Pedido",
+            "location: class CalculadoraPedido"
+          ]
+        },
+        {
+          "archivo": "CalculadoraPedido.java",
+          "linea": 25,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Pedido",
+            "location: class CalculadoraPedido"
+          ]
+        },
+        {
+          "archivo": "CalculadoraPedido.java",
+          "linea": 34,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Pedido",
+            "location: class CalculadoraPedido"
+          ]
+        },
+        {
+          "archivo": "CalculadoraPedido.java",
+          "linea": 44,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Pedido",
+            "location: class CalculadoraPedido"
+          ]
+        },
+        {
+          "archivo": "CalculadoraPedido.java",
+          "linea": 11,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class LineaPedido",
+            "location: class CalculadoraPedido"
+          ]
+        },
+        {
+          "archivo": "CalculadoraPedido.java",
+          "linea": 49,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class LineaPedido",
+            "location: class CalculadoraPedido"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "CalculadoraPedido.java",
+          "linea": 6,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Pedido",
+            "location: class CalculadoraPedido"
+          ]
+        },
+        {
+          "archivo": "CalculadoraPedido.java",
+          "linea": 17,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Pedido",
+            "location: class CalculadoraPedido"
+          ]
+        },
+        {
+          "archivo": "CalculadoraPedido.java",
+          "linea": 25,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Pedido",
+            "location: class CalculadoraPedido"
+          ]
+        },
+        {
+          "archivo": "CalculadoraPedido.java",
+          "linea": 34,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Pedido",
+            "location: class CalculadoraPedido"
+          ]
+        },
+        {
+          "archivo": "CalculadoraPedido.java",
+          "linea": 44,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Pedido",
+            "location: class CalculadoraPedido"
+          ]
+        },
+        {
+          "archivo": "CalculadoraPedido.java",
+          "linea": 11,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class LineaPedido",
+            "location: class CalculadoraPedido"
+          ]
+        },
+        {
+          "archivo": "CalculadoraPedido.java",
+          "linea": 49,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class LineaPedido",
+            "location: class CalculadoraPedido"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": true,
+      "superadas": 4,
+      "total": 7,
+      "estado": "FALLOS",
+      "errores": []
+    }
+  ]
+}

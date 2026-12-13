@@ -1,0 +1,21 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "CarritoCompras.java",
+          "linea": 42,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method findByCodigo(String)",
+            "location: class Producto"
+          ]
+        }
+      ]
+    }
+  ]
+}

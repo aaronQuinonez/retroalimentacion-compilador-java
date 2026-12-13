@@ -1,0 +1,152 @@
+{
+  "C0": [
+    {
+      "compila": true,
+      "superadas": 7,
+      "total": 7,
+      "estado": "OK",
+      "errores": []
+    }
+  ],
+  "C1": [
+    {
+      "compila": true,
+      "superadas": 7,
+      "total": 7,
+      "estado": "OK",
+      "errores": []
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "Matriz.java",
+          "linea": 95,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method set(int,int,double)",
+            "location: variable m1 of type Matriz"
+          ]
+        },
+        {
+          "archivo": "Matriz.java",
+          "linea": 96,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method set(int,int,double)",
+            "location: variable m1 of type Matriz"
+          ]
+        },
+        {
+          "archivo": "Matriz.java",
+          "linea": 97,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method set(int,int,double)",
+            "location: variable m1 of type Matriz"
+          ]
+        },
+        {
+          "archivo": "Matriz.java",
+          "linea": 98,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method set(int,int,double)",
+            "location: variable m1 of type Matriz"
+          ]
+        },
+        {
+          "archivo": "Matriz.java",
+          "linea": 99,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method set(int,int,double)",
+            "location: variable m1 of type Matriz"
+          ]
+        },
+        {
+          "archivo": "Matriz.java",
+          "linea": 100,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method set(int,int,double)",
+            "location: variable m1 of type Matriz"
+          ]
+        },
+        {
+          "archivo": "Matriz.java",
+          "linea": 103,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method set(int,int,double)",
+            "location: variable m2 of type Matriz"
+          ]
+        },
+        {
+          "archivo": "Matriz.java",
+          "linea": 104,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method set(int,int,double)",
+            "location: variable m2 of type Matriz"
+          ]
+        },
+        {
+          "archivo": "Matriz.java",
+          "linea": 105,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method set(int,int,double)",
+            "location: variable m2 of type Matriz"
+          ]
+        },
+        {
+          "archivo": "Matriz.java",
+          "linea": 106,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method set(int,int,double)",
+            "location: variable m2 of type Matriz"
+          ]
+        },
+        {
+          "archivo": "Matriz.java",
+          "linea": 107,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method set(int,int,double)",
+            "location: variable m2 of type Matriz"
+          ]
+        },
+        {
+          "archivo": "Matriz.java",
+          "linea": 108,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: method set(int,int,double)",
+            "location: variable m2 of type Matriz"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": true,
+      "superadas": 6,
+      "total": 7,
+      "estado": "FALLOS",
+      "errores": []
+    }
+  ],
+  "C2": [
+    {
+      "compila": true,
+      "superadas": 7,
+      "total": 7,
+      "estado": "OK",
+      "errores": []
+    }
+  ]
+}

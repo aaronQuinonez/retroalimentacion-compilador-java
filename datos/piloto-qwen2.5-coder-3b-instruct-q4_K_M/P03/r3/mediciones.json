@@ -1,0 +1,168 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 1,
+          "mensaje": "class, interface, enum, or record expected",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 1,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 1,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 1,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 1,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 3,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 3,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 3,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 6,
+          "mensaje": "class, interface, enum, or record expected",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 7,
+          "mensaje": "class, interface, enum, or record expected",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 8,
+          "mensaje": "class, interface, enum, or record expected",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 53,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 53,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 53,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 55,
+          "mensaje": "illegal character: '#'",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 55,
+          "mensaje": "illegal character: '#'",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 55,
+          "mensaje": "illegal character: '#'",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 55,
+          "mensaje": "class, interface, enum, or record expected",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 56,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 56,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 59,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 59,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 59,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 59,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 59,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "SeleccionOfertas.java",
+          "linea": 59,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        }
+      ]
+    }
+  ]
+}

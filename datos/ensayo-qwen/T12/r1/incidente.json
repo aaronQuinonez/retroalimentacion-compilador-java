@@ -1,0 +1,6 @@
+{
+  "C1": {
+    "error": "timed out",
+    "tipo": "TimeoutError"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ValidadorCliente.java",
+          "linea": 9,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Validador"
+          ]
+        },
+        {
+          "archivo": "ValidadorCliente.java",
+          "linea": 11,
+          "mensaje": "method does not override or implement a method from a supertype",
+          "detalles": []
+        }
+      ]
+    }
+  ]
+}

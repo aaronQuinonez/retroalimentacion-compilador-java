@@ -1,0 +1,52 @@
+{
+  "C0": [
+    {
+      "compila": true,
+      "superadas": 4,
+      "total": 6,
+      "estado": "FALLOS",
+      "errores": []
+    }
+  ],
+  "C1": [
+    {
+      "compila": true,
+      "superadas": 4,
+      "total": 6,
+      "estado": "FALLOS",
+      "errores": []
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "HistorialEventos.java",
+          "linea": 45,
+          "mensaje": "incompatible types: cannot infer type arguments for ArrayList<>",
+          "detalles": [
+            "reason: inference variable E has incompatible bounds"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": true,
+      "superadas": 4,
+      "total": 6,
+      "estado": "FALLOS",
+      "errores": []
+    }
+  ],
+  "C2": [
+    {
+      "compila": true,
+      "superadas": 4,
+      "total": 6,
+      "estado": "FALLOS",
+      "errores": []
+    }
+  ]
+}

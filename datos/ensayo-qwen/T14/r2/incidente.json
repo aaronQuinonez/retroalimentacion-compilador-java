@@ -1,0 +1,6 @@
+{
+  "C1": {
+    "error": "Respuesta sin un archivo Java reconocible",
+    "tipo": "ValueError"
+  }
+}

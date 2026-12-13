@@ -1,0 +1,156 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 1,
+          "mensaje": "class, interface, enum, or record expected",
+          "detalles": []
+        },
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 3,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 3,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 3,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 6,
+          "mensaje": "class, interface, enum, or record expected",
+          "detalles": []
+        },
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 7,
+          "mensaje": "class, interface, enum, or record expected",
+          "detalles": []
+        },
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 72,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 72,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 72,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 74,
+          "mensaje": "illegal character: '#'",
+          "detalles": []
+        },
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 74,
+          "mensaje": "illegal character: '#'",
+          "detalles": []
+        },
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 74,
+          "mensaje": "illegal character: '#'",
+          "detalles": []
+        },
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 74,
+          "mensaje": "class, interface, enum, or record expected",
+          "detalles": []
+        },
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 78,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 78,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 84,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 84,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 86,
+          "mensaje": "illegal character: '#'",
+          "detalles": []
+        },
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 86,
+          "mensaje": "illegal character: '#'",
+          "detalles": []
+        },
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 86,
+          "mensaje": "illegal character: '#'",
+          "detalles": []
+        },
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 88,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 88,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 88,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        },
+        {
+          "archivo": "BalanceKardex.java",
+          "linea": 88,
+          "mensaje": "illegal character: '`'",
+          "detalles": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 7,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Moneda",
+            "location: class ConversorMoneda"
+          ]
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 9,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Moneda",
+            "location: class ConversorMoneda"
+          ]
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 23,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Moneda",
+            "location: class ConversorMoneda"
+          ]
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 23,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Moneda",
+            "location: class ConversorMoneda"
+          ]
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 35,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Moneda",
+            "location: class ConversorMoneda"
+          ]
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 40,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Moneda",
+            "location: class ConversorMoneda"
+          ]
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 14,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Moneda",
+            "location: class ConversorMoneda"
+          ]
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 15,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable Moneda",
+            "location: class ConversorMoneda"
+          ]
+        }
+      ]
+    }
+  ],
+  "C1": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 7,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Moneda",
+            "location: class ConversorMoneda"
+          ]
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 9,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Moneda",
+            "location: class ConversorMoneda"
+          ]
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 23,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Moneda",
+            "location: class ConversorMoneda"
+          ]
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 23,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Moneda",
+            "location: class ConversorMoneda"
+          ]
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 35,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Moneda",
+            "location: class ConversorMoneda"
+          ]
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 40,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Moneda",
+            "location: class ConversorMoneda"
+          ]
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 14,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Moneda",
+            "location: class ConversorMoneda"
+          ]
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 15,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable Moneda",
+            "location: class ConversorMoneda"
+          ]
+        }
+      ]
+    }
+  ]
+}

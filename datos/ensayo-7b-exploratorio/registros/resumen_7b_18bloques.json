@@ -1,0 +1,137 @@
+{
+  "bloques": 18,
+  "bloques_completos": 9,
+  "bloques_evaluados_por_condicion": {
+    "C0": 16,
+    "C1": 10,
+    "C2": 15
+  },
+  "metricas": {
+    "C0": {
+      "N": 16,
+      "TC0": 75.0,
+      "TC": 75.0,
+      "Pass0": 56.25,
+      "Pass1": 56.25,
+      "TPS": 72.32142857142857,
+      "Iter": 0,
+      "Rep": 0,
+      "Reg": 0,
+      "DG": 0,
+      "RepF": 0,
+      "RegF": 0,
+      "DGF": 0,
+      "sin_compilar": 4,
+      "API": 0,
+      "Success": [
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0
+      ],
+      "fallo_inicial_compilacion": 4,
+      "fallo_inicial_compila_pero_no_pasa": 3
+    },
+    "C1": {
+      "N": 10,
+      "TC0": 70.0,
+      "TC": 70.0,
+      "Pass0": 60.0,
+      "Pass1": 50.0,
+      "TPS": 61.904761904761905,
+      "Iter": 0.5,
+      "Rep": 0,
+      "Reg": 0,
+      "DG": 0,
+      "RepF": 0,
+      "RegF": 1,
+      "DGF": -10.0,
+      "sin_compilar": 3,
+      "API": 0,
+      "Success": [
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0
+      ],
+      "fallo_inicial_compilacion": 3,
+      "fallo_inicial_compila_pero_no_pasa": 1
+    },
+    "C2": {
+      "N": 15,
+      "TC0": 80.0,
+      "TC": 86.66666666666667,
+      "Pass0": 60.0,
+      "Pass1": 66.66666666666666,
+      "TPS": 83.80952380952381,
+      "Iter": 0.7333333333333333,
+      "Rep": 1,
+      "Reg": 0,
+      "DG": 6.666666666666667,
+      "RepF": 1,
+      "RegF": 0,
+      "DGF": 6.666666666666667,
+      "sin_compilar": 2,
+      "API": 0,
+      "Success": [
+        80.0,
+        86.66666666666667,
+        86.66666666666667,
+        86.66666666666667,
+        86.66666666666667,
+        86.66666666666667
+      ],
+      "fallo_inicial_compilacion": 3,
+      "fallo_inicial_compila_pero_no_pasa": 3
+    }
+  },
+  "contraste_descriptivo_C2_C1": {
+    "pares": 9,
+    "compilacion": {
+      "favorecen_C2": 0,
+      "favorecen_C1": 0,
+      "delta_pp": 0
+    },
+    "funcional": {
+      "favorecen_C2": 1,
+      "favorecen_C1": 0,
+      "delta_pp": 11.11111111111111
+    },
+    "diferencia_media_ediciones": 0.7777777777777778
+  },
+  "consumo": {
+    "bloques_con_consumo": 16,
+    "generacion_compartida_media": {
+      "segundos": 45.97604000614956,
+      "tokens_entrada": 330.8125,
+      "tokens_salida": 950.25
+    },
+    "incremental_medio_por_rama": {
+      "C0": {
+        "llamadas_modelo": 0,
+        "segundos_api": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "llamadas_compilador": 0
+      },
+      "C1": {
+        "llamadas_modelo": 1.75,
+        "segundos_api": 34.41121408139588,
+        "input_tokens": 1566.125,
+        "output_tokens": 672.3125,
+        "llamadas_compilador": 0
+      },
+      "C2": {
+        "llamadas_modelo": 0.75,
+        "segundos_api": 20.598407412529923,
+        "input_tokens": 694.625,
+        "output_tokens": 443.9375,
+        "llamadas_compilador": 1.6875
+      }
+    }
+  }
+}

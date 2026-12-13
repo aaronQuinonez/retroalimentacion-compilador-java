@@ -1,0 +1,43 @@
+{
+  "C0": [
+    {
+      "compila": true,
+      "superadas": 6,
+      "total": 7,
+      "estado": "FALLOS",
+      "errores": []
+    }
+  ],
+  "C1": [
+    {
+      "compila": true,
+      "superadas": 6,
+      "total": 7,
+      "estado": "FALLOS",
+      "errores": []
+    },
+    {
+      "compila": true,
+      "superadas": 6,
+      "total": 7,
+      "estado": "FALLOS",
+      "errores": []
+    },
+    {
+      "compila": true,
+      "superadas": 6,
+      "total": 7,
+      "estado": "FALLOS",
+      "errores": []
+    }
+  ],
+  "C2": [
+    {
+      "compila": true,
+      "superadas": 6,
+      "total": 7,
+      "estado": "FALLOS",
+      "errores": []
+    }
+  ]
+}

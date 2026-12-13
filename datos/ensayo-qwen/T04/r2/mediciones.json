@@ -1,0 +1,50 @@
+{
+  "C0": [
+    {
+      "compila": true,
+      "superadas": 7,
+      "total": 7,
+      "estado": "OK",
+      "errores": []
+    }
+  ],
+  "C1": [
+    {
+      "compila": true,
+      "superadas": 7,
+      "total": 7,
+      "estado": "OK",
+      "errores": []
+    },
+    {
+      "compila": true,
+      "superadas": 7,
+      "total": 7,
+      "estado": "OK",
+      "errores": []
+    },
+    {
+      "compila": true,
+      "superadas": 7,
+      "total": 7,
+      "estado": "OK",
+      "errores": []
+    },
+    {
+      "compila": true,
+      "superadas": 7,
+      "total": 7,
+      "estado": "OK",
+      "errores": []
+    }
+  ],
+  "C2": [
+    {
+      "compila": true,
+      "superadas": 7,
+      "total": 7,
+      "estado": "OK",
+      "errores": []
+    }
+  ]
+}

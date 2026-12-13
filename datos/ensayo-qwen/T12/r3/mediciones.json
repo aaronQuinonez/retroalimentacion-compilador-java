@@ -1,0 +1,104 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 37,
+          "mensaje": "incompatible types: inference variable T has incompatible bounds",
+          "detalles": []
+        }
+      ]
+    }
+  ],
+  "C2": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 37,
+          "mensaje": "incompatible types: inference variable T has incompatible bounds",
+          "detalles": []
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 37,
+          "mensaje": "incompatible types: inference variable T has incompatible bounds",
+          "detalles": []
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 36,
+          "mensaje": "incompatible types: inference variable T has incompatible bounds",
+          "detalles": []
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 36,
+          "mensaje": "incompatible types: inference variable T has incompatible bounds",
+          "detalles": []
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 36,
+          "mensaje": "incompatible types: inference variable T has incompatible bounds",
+          "detalles": []
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "RepositorioProductosMemoria.java",
+          "linea": 36,
+          "mensaje": "incompatible types: inference variable T has incompatible bounds",
+          "detalles": []
+        }
+      ]
+    }
+  ]
+}

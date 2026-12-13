@@ -1,0 +1,99 @@
+{
+  "bloques_previstos": 24,
+  "bloques_iniciados": 24,
+  "detenido_por_limite_de_tiempo": false,
+  "bloques_completos": 21,
+  "bloques_evaluados_por_condicion": {
+    "C0": 21,
+    "C1": 21,
+    "C2": 21
+  },
+  "metricas": {
+    "C0": {
+      "N": 21,
+      "TC0": 85.71428571428571,
+      "TC": 85.71428571428571,
+      "Pass0": 57.14285714285714,
+      "Pass1": 57.14285714285714,
+      "TPS": 76.30385487528345,
+      "Iter": 0,
+      "Rep": 0,
+      "Reg": 0,
+      "DG": 0,
+      "RepF": 0,
+      "RegF": 0,
+      "DGF": 0,
+      "sin_compilar": 3,
+      "API": 0,
+      "Success": [
+        85.71428571428571,
+        85.71428571428571,
+        85.71428571428571
+      ],
+      "fallo_inicial_compilacion": 3,
+      "fallo_inicial_compila_pero_no_pasa": 6
+    },
+    "C1": {
+      "N": 21,
+      "TC0": 85.71428571428571,
+      "TC": 85.71428571428571,
+      "Pass0": 57.14285714285714,
+      "Pass1": 47.61904761904761,
+      "TPS": 74.82993197278911,
+      "Iter": 0.7142857142857143,
+      "Rep": 0,
+      "Reg": 0,
+      "DG": 0,
+      "RepF": 0,
+      "RegF": 2,
+      "DGF": -9.523809523809524,
+      "sin_compilar": 3,
+      "API": 0,
+      "Success": [
+        85.71428571428571,
+        85.71428571428571,
+        85.71428571428571
+      ],
+      "fallo_inicial_compilacion": 3,
+      "fallo_inicial_compila_pero_no_pasa": 6
+    },
+    "C2": {
+      "N": 21,
+      "TC0": 85.71428571428571,
+      "TC": 85.71428571428571,
+      "Pass0": 57.14285714285714,
+      "Pass1": 57.14285714285714,
+      "TPS": 76.30385487528345,
+      "Iter": 0.2857142857142857,
+      "Rep": 0,
+      "Reg": 0,
+      "DG": 0,
+      "RepF": 0,
+      "RegF": 0,
+      "DGF": 0,
+      "sin_compilar": 3,
+      "API": 0,
+      "Success": [
+        85.71428571428571,
+        85.71428571428571,
+        85.71428571428571
+      ],
+      "fallo_inicial_compilacion": 3,
+      "fallo_inicial_compila_pero_no_pasa": 6
+    }
+  },
+  "contraste_descriptivo_C2_C1": {
+    "pares": 21,
+    "compilacion": {
+      "favorecen_C2": 0,
+      "favorecen_C1": 0,
+      "delta_pp": 0
+    },
+    "funcional": {
+      "favorecen_C2": 2,
+      "favorecen_C1": 0,
+      "delta_pp": 9.523809523809524
+    },
+    "diferencia_media_ediciones": -0.42857142857142855
+  }
+}

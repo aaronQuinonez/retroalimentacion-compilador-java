@@ -1,0 +1,11 @@
+{
+  "C0": [
+    {
+      "compila": true,
+      "superadas": 0,
+      "total": 7,
+      "estado": "API_INCOMPATIBLE",
+      "errores": []
+    }
+  ]
+}

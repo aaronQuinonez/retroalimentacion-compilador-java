@@ -1,0 +1,30 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 6,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ServicioCatalogo.java",
+          "linea": 12,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Repositorio",
+            "location: class ServicioCatalogo"
+          ]
+        },
+        {
+          "archivo": "ServicioCatalogo.java",
+          "linea": 14,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class Repositorio",
+            "location: class ServicioCatalogo"
+          ]
+        }
+      ]
+    }
+  ]
+}

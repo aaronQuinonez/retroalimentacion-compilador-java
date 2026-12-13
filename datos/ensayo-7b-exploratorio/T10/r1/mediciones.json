@@ -1,0 +1,440 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 9,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable prioridad",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 10,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable ordenEntra",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 44,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable prioridad",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 45,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable ordenEntra",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 57,
+          "mensaje": "incompatible types: possible lossy conversion from long to int",
+          "detalles": []
+        }
+      ]
+    }
+  ],
+  "C1": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 9,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable prioridad",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 10,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable ordenEntra",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 44,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable prioridad",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 45,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable ordenEntra",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 57,
+          "mensaje": "incompatible types: possible lossy conversion from long to int",
+          "detalles": []
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 7,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class AtomicLong",
+            "location: class ColaPrioridadTareas"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 10,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable prioridad",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 11,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable ordenEntra",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 12,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class AtomicLong",
+            "location: class ColaPrioridadTareas"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 46,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable prioridad",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 47,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable ordenEntra",
+            "location: variable tarea of type Object"
+          ]
+        }
+      ]
+    }
+  ],
+  "C2": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 9,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable prioridad",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 10,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable ordenEntra",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 44,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable prioridad",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 45,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable ordenEntra",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 57,
+          "mensaje": "incompatible types: possible lossy conversion from long to int",
+          "detalles": []
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 10,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable prioridad",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 11,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable ordenEntra",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 45,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable prioridad",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 46,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable ordenEntra",
+            "location: variable tarea of type Object"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 10,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable prioridad",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 11,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable ordenEntra",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 45,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable prioridad",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 46,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable ordenEntra",
+            "location: variable tarea of type Object"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 11,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable prioridad",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 12,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable ordenEntra",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 46,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable prioridad",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 47,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable ordenEntra",
+            "location: variable tarea of type Object"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 11,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable prioridad",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 12,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable ordenEntra",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 46,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable prioridad",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 47,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable ordenEntra",
+            "location: variable tarea of type Object"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 11,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable prioridad",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 12,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable ordenEntra",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 46,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable prioridad",
+            "location: variable tarea of type Object"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 47,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable ordenEntra",
+            "location: variable tarea of type Object"
+          ]
+        }
+      ]
+    }
+  ]
+}

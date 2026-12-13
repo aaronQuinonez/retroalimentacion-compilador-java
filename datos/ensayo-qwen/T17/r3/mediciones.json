@@ -1,0 +1,264 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 34,
+          "mensaje": "bad operand types for binary operator '=='",
+          "detalles": []
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 46,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable tasasAPen",
+            "location: class ConversorMoneda"
+          ]
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 47,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable tasasAPen",
+            "location: class ConversorMoneda"
+          ]
+        }
+      ]
+    }
+  ],
+  "C1": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 34,
+          "mensaje": "bad operand types for binary operator '=='",
+          "detalles": []
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 46,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable tasasAPen",
+            "location: class ConversorMoneda"
+          ]
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 47,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable tasasAPen",
+            "location: class ConversorMoneda"
+          ]
+        }
+      ]
+    }
+  ],
+  "C2": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 34,
+          "mensaje": "bad operand types for binary operator '=='",
+          "detalles": []
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 46,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable tasasAPen",
+            "location: class ConversorMoneda"
+          ]
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 47,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable tasasAPen",
+            "location: class ConversorMoneda"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 34,
+          "mensaje": "bad operand types for binary operator '=='",
+          "detalles": []
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 46,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable tasasAPen",
+            "location: class ConversorMoneda"
+          ]
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 47,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable tasasAPen",
+            "location: class ConversorMoneda"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 34,
+          "mensaje": "bad operand types for binary operator '=='",
+          "detalles": []
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 46,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable tasasAPen",
+            "location: class ConversorMoneda"
+          ]
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 47,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable tasasAPen",
+            "location: class ConversorMoneda"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 34,
+          "mensaje": "bad operand types for binary operator '=='",
+          "detalles": []
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 46,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable tasasAPen",
+            "location: class ConversorMoneda"
+          ]
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 47,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable tasasAPen",
+            "location: class ConversorMoneda"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 34,
+          "mensaje": "bad operand types for binary operator '=='",
+          "detalles": []
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 46,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable tasasAPen",
+            "location: class ConversorMoneda"
+          ]
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 47,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable tasasAPen",
+            "location: class ConversorMoneda"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 34,
+          "mensaje": "bad operand types for binary operator '=='",
+          "detalles": []
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 46,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable tasasAPen",
+            "location: class ConversorMoneda"
+          ]
+        },
+        {
+          "archivo": "ConversorMoneda.java",
+          "linea": 47,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable tasasAPen",
+            "location: class ConversorMoneda"
+          ]
+        }
+      ]
+    }
+  ]
+}

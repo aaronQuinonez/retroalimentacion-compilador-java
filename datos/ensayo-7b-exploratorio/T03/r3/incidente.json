@@ -1,0 +1,6 @@
+{
+  "generacion": {
+    "error": "Respuesta sin un único bloque para la clase solicitada",
+    "tipo": "ValueError"
+  }
+}

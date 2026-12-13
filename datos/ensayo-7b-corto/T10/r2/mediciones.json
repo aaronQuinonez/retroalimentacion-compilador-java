@@ -1,0 +1,204 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 10,
+          "mensaje": "incompatible types: cannot infer type-variable(s) T,U",
+          "detalles": [
+            "required: no arguments",
+            "found: Object",
+            "reason: actual and formal argument lists differ in length)"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 53,
+          "mensaje": "incompatible types: cannot infer type-variable(s) T,U",
+          "detalles": [
+            "required: no arguments",
+            "found: Object",
+            "reason: actual and formal argument lists differ in length)"
+          ]
+        }
+      ]
+    }
+  ],
+  "C1": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 10,
+          "mensaje": "incompatible types: cannot infer type-variable(s) T,U",
+          "detalles": [
+            "required: no arguments",
+            "found: Object",
+            "reason: actual and formal argument lists differ in length)"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 53,
+          "mensaje": "incompatible types: cannot infer type-variable(s) T,U",
+          "detalles": [
+            "required: no arguments",
+            "found: Object",
+            "reason: actual and formal argument lists differ in length)"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 11,
+          "mensaje": "incompatible types: cannot infer type-variable(s) T,U",
+          "detalles": [
+            "required: no arguments",
+            "found: Object",
+            "reason: actual and formal argument lists differ in length)"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 26,
+          "mensaje": "incompatible types: cannot infer type-variable(s) T,U",
+          "detalles": [
+            "required: no arguments",
+            "found: Object",
+            "reason: actual and formal argument lists differ in length)"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 9,
+          "mensaje": "incompatible types: cannot infer type-variable(s) T,U",
+          "detalles": [
+            "required: no arguments",
+            "found: Object",
+            "reason: actual and formal argument lists differ in length)"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 48,
+          "mensaje": "incompatible types: cannot infer type-variable(s) T,U",
+          "detalles": [
+            "required: no arguments",
+            "found: Object",
+            "reason: actual and formal argument lists differ in length)"
+          ]
+        }
+      ]
+    }
+  ],
+  "C2": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 10,
+          "mensaje": "incompatible types: cannot infer type-variable(s) T,U",
+          "detalles": [
+            "required: no arguments",
+            "found: Object",
+            "reason: actual and formal argument lists differ in length)"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 53,
+          "mensaje": "incompatible types: cannot infer type-variable(s) T,U",
+          "detalles": [
+            "required: no arguments",
+            "found: Object",
+            "reason: actual and formal argument lists differ in length)"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 10,
+          "mensaje": "incompatible types: cannot infer type-variable(s) T,U",
+          "detalles": [
+            "required: no arguments",
+            "found: Object",
+            "reason: actual and formal argument lists differ in length)"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 53,
+          "mensaje": "incompatible types: cannot infer type-variable(s) T,U",
+          "detalles": [
+            "required: no arguments",
+            "found: Object",
+            "reason: actual and formal argument lists differ in length)"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 10,
+          "mensaje": "incompatible types: cannot infer type-variable(s) T,U",
+          "detalles": [
+            "required: no arguments",
+            "found: Object",
+            "reason: actual and formal argument lists differ in length)"
+          ]
+        },
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 53,
+          "mensaje": "incompatible types: cannot infer type-variable(s) T,U",
+          "detalles": [
+            "required: no arguments",
+            "found: Object",
+            "reason: actual and formal argument lists differ in length)"
+          ]
+        }
+      ]
+    }
+  ]
+}

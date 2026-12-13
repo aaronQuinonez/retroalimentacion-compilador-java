@@ -1,0 +1,63 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 9,
+          "mensaje": "incompatible types: cannot infer type arguments for PriorityQueue<>",
+          "detalles": [
+            "reason: inference variable E has incompatible bounds"
+          ]
+        }
+      ]
+    }
+  ],
+  "C1": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 9,
+          "mensaje": "incompatible types: cannot infer type arguments for PriorityQueue<>",
+          "detalles": [
+            "reason: inference variable E has incompatible bounds"
+          ]
+        }
+      ]
+    }
+  ],
+  "C2": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "ColaPrioridadTareas.java",
+          "linea": 9,
+          "mensaje": "incompatible types: cannot infer type arguments for PriorityQueue<>",
+          "detalles": [
+            "reason: inference variable E has incompatible bounds"
+          ]
+        }
+      ]
+    },
+    {
+      "compila": true,
+      "superadas": 4,
+      "total": 7,
+      "estado": "FALLOS",
+      "errores": []
+    }
+  ]
+}

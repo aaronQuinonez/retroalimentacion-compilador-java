@@ -1,0 +1,21 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "Fraccion.java",
+          "linea": 69,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable Objects",
+            "location: class Fraccion"
+          ]
+        }
+      ]
+    }
+  ]
+}

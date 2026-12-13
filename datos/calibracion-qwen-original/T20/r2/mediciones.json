@@ -1,0 +1,30 @@
+{
+  "C0": [
+    {
+      "compila": false,
+      "superadas": 0,
+      "total": 7,
+      "estado": "NO_COMPILA",
+      "errores": [
+        {
+          "archivo": "GestorPedidos.java",
+          "linea": 39,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: class NoSuchElementException",
+            "location: class GestorPedidos"
+          ]
+        },
+        {
+          "archivo": "GestorPedidos.java",
+          "linea": 54,
+          "mensaje": "cannot find symbol",
+          "detalles": [
+            "symbol: variable cliente",
+            "location: class GestorPedidos"
+          ]
+        }
+      ]
+    }
+  ]
+}

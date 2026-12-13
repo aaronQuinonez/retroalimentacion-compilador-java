@@ -1,0 +1,94 @@
+{
+  "informe": "datos/pit/original/mutations.xml",
+  "total_mutantes": 366,
+  "estados": {
+    "KILLED": 326,
+    "NO_COVERAGE": 5,
+    "SURVIVED": 31,
+    "TIMED_OUT": 4
+  },
+  "atributo_detected": {
+    "false": 36,
+    "true": 330
+  },
+  "por_clase": {
+    "tareas.AgendaContactos": {
+      "KILLED": 15
+    },
+    "tareas.CacheLRU": {
+      "KILLED": 8
+    },
+    "tareas.CalculadoraPedido": {
+      "KILLED": 17,
+      "SURVIVED": 1
+    },
+    "tareas.CarritoCompras": {
+      "KILLED": 16,
+      "SURVIVED": 2
+    },
+    "tareas.ColaPrioridadTareas": {
+      "KILLED": 12,
+      "NO_COVERAGE": 2
+    },
+    "tareas.ContadorPalabras": {
+      "KILLED": 16,
+      "SURVIVED": 2
+    },
+    "tareas.ConversorMoneda": {
+      "KILLED": 11,
+      "SURVIVED": 1
+    },
+    "tareas.ConversorRomano": {
+      "KILLED": 22,
+      "TIMED_OUT": 2
+    },
+    "tareas.CuentaBancaria": {
+      "KILLED": 9,
+      "NO_COVERAGE": 1,
+      "SURVIVED": 3
+    },
+    "tareas.Fraccion": {
+      "KILLED": 35,
+      "NO_COVERAGE": 2,
+      "SURVIVED": 5,
+      "TIMED_OUT": 1
+    },
+    "tareas.GestorPedidos": {
+      "KILLED": 23
+    },
+    "tareas.HistorialEventos": {
+      "KILLED": 18,
+      "SURVIVED": 1
+    },
+    "tareas.InventarioAlmacen": {
+      "KILLED": 13,
+      "SURVIVED": 4
+    },
+    "tareas.Matriz": {
+      "KILLED": 42,
+      "SURVIVED": 5
+    },
+    "tareas.PilaAcotada": {
+      "KILLED": 13,
+      "SURVIVED": 1
+    },
+    "tareas.RepositorioProductosMemoria": {
+      "KILLED": 9
+    },
+    "tareas.ServicioCatalogo": {
+      "KILLED": 7,
+      "SURVIVED": 3
+    },
+    "tareas.ServicioRecordatorios": {
+      "KILLED": 13
+    },
+    "tareas.ValidadorCliente": {
+      "KILLED": 16,
+      "SURVIVED": 3,
+      "TIMED_OUT": 1
+    },
+    "tareas.ValidadorContrasena": {
+      "KILLED": 11
+    }
+  }
+}

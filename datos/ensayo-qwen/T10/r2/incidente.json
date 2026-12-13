@@ -1,0 +1,10 @@
+{
+  "C1": {
+    "error": "C1 no emitió un veredicto válido",
+    "tipo": "ValueError"
+  },
+  "C2": {
+    "error": "Respuesta sin un archivo Java reconocible",
+    "tipo": "ValueError"
+  }
+}
