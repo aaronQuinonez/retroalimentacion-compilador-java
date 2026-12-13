@@ -4,8 +4,7 @@ Material complementario del artículo. El estudio compara la generación directa
 
 | Material | Contenido |
 | --- | --- |
-| [articulo_2.tex](articulo_2.tex) | Manuscrito IEEE con metodología, resultados y referencias bibliográficas. |
-| [Manual de despliegue y reproducción](MANUAL_DESPLIEGUE.md) | Instalación, validación de referencias, ensayo corto con 7B, análisis, PIT y compilación del artículo. |
+| [Manual de despliegue y reproducción](MANUAL_DESPLIEGUE.md) | Instalación, validación de referencias, ensayo corto con 7B, análisis y PIT. |
 | [Banco completo](corridas/banco-historico) | 20 tareas Java y 132 pruebas JUnit. |
 | [Banco de evaluación](corridas/banco-evaluacion) | 12 tareas y 78 pruebas, usadas en los ensayos comparativos. |
 | [Banco de segunda calibración](corridas/banco-calibracion-original) | Las 8 tareas restantes y sus 54 pruebas. |

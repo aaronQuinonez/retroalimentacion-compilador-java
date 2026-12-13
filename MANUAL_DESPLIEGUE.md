@@ -96,14 +96,3 @@ mvn -f reproduccion/pit-suplemento/pom.xml test-compile org.pitest:pitest-maven:
 ```
 
 Busca el XML en `target/pit-reports/mutations.xml` dentro de cada proyecto generado. El estudio registró 326 mutantes eliminados y 4 marcados por tiempo agotado, para 330 detecciones de 366 en cada variante. Los [informes archivados](datos/pit) permiten verificar los conteos originales.
-
-## 5. Compilar el manuscrito
-
-Instala una distribución LaTeX con `pdflatex`, los paquetes que usa el preámbulo y las fuentes T1. La clase IEEEtran se incluye junto al manuscrito. Desde la raíz, ejecuta dos veces:
-
-```bash
-pdflatex -interaction=nonstopmode -halt-on-error articulo_2.tex
-pdflatex -interaction=nonstopmode -halt-on-error articulo_2.tex
-```
-
-El resultado se genera en `articulo_2.pdf`.
